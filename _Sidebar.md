@@ -6,7 +6,7 @@
  
 ### Modules
 * [Actions](https://github.com/velddev/miki/wiki/Actions)
-* [Accounts](https://github.com/velddev/Miki-Documentation/wiki/Module:accounts)
+* [Accounts](https://github.com/velddev/miki/wiki/Accounts)
 * [Achievements](https://github.com/velddev/Miki-Documentation/wiki/achievements:overview)
 * [Admin](https://github.com/velddev/Miki-Documentation/wiki/Module:admincommands)
 * [Fun](https://github.com/velddev/Miki-Documentation/wiki/Module:fun)
