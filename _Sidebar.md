@@ -1,7 +1,7 @@
 # Miki
 ### Information
-* [Home](https://github.com/velddev/Miki-Documentation/wiki/)
-* [About](https://github.com/velddev/Miki-Documentation/wiki/about)
+* [Home](https://github.com/velddev/miki/wiki)
+* [About](https://github.com/velddev/miki/wiki/About)
 * [Credits](https://github.com/velddev/Miki-Documentation/wiki/credits)
  
 ### Modules
