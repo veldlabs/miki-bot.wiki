@@ -2,7 +2,7 @@
 ### Information
 * [Home](https://github.com/velddev/miki/wiki)
 * [About](https://github.com/velddev/miki/wiki/About)
-* [Credits](https://github.com/velddev/Miki-Documentation/wiki/credits)
+* [Credits](https://github.com/velddev/miki/wiki/Credits)
  
 ### Modules
 * [Actions](https://github.com/velddev/Miki-Documentation/wiki/Module:actions)
