@@ -10,12 +10,12 @@
 ![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards. **No Longer Obtainable**<br>
 
 ###Level Achievements
-Novice - get level 3<br>
-Intermediate - get level 5<br>
-Experienced - get level 10<br>
-Expert - get level 15<br>
-Sage - get level 16<br>
-Master - get level 25<br>
+![](http://i.imgur.com/4RBNFHw.png) Novice - get level 3<br>
+![](http://i.imgur.com/NtMcEKl.png) Intermediate - get level 5<br>
+![](http://i.imgur.com/Uc7C3tH.png) Experienced - get level 10<br>
+![](http://i.imgur.com/wIPYlZ7.png) Expert - get level 15<br>
+![](http://i.imgur.com/JV2ipos.png) Sage - get level 16<br>
+![](http://i.imgur.com/xUriTgr.png) Master - get level 25<br>
 
 ###Secret Achievements
 :smirk: Lenny  - say a secret phrase<br>
