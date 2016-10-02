@@ -18,9 +18,9 @@
 ![](http://i.imgur.com/xUriTgr.png) Master - get level 25<br>
 
 ###Secret Achievements
-:smirk: Lenny  - say a secret phrase<br>
-:frog: o shit waddup! - say a secret phrase<br>
-:boat: Shipgirl - say a secret phrase<br>
-:memo: Chef - do a specific action<br>
-:game_die: Unlucky - never lucky...<br>
-:four_leaf_clover: Lucky - very lucky<br>
+![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase<br>
+![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase<br>
+![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
+![](http://i.imgur.com/akhH3oJ.png) Chef - do a specific action<br>
+![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
+![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
