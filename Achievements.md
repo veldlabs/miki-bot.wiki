@@ -1,6 +1,6 @@
 ###General Achievements
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
-:star2: Developer - an achievement for the developer<br>
+![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer<br>
 :space_invader: Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
 :moneybag: Donator - Donate and add your id or name#identifier in extra information<br>
 :books: Informed - use the `>info` command<br>
