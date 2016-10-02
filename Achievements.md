@@ -1,5 +1,5 @@
 ###General Achievements
-Contributor - an achievement for the contributors<br>
+Contributor - an achievement for the contributors<br> 
 Developer - an achievement for the developer<br>
 Glitch - break Miki, and report in miki-dev<br>
 Helper - helping me around in the Miki server<br>
@@ -7,8 +7,8 @@ Donator - Donate and add your id or name#identifier in extra information<br>
 Informed - use the `>info` command<br>
 
 ###Leaderboards Achievements
-Champion - reach the top of the global leaderboards<br>
-Guardian - reach the global leaderboards. However, it is broken in the current version (0.1.72)<br>
+Champion - Reach the top of the leaderboards **No Longer Obtainable**<br>
+Guardian - Reach the leaderboards. **No Longer Obtainable**<br>
 
 ###Level Achievements
 Novice - get level 3<br>
