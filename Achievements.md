@@ -18,7 +18,7 @@ Sage - get level 16<br>
 Master - get level 25<br>
 
 ###Secret Achievements
-:smirk: Lenny  - say a secret phrase<br>
+![](https://discordapp.com/assets/1b6c783f128fe9fa93aee4d32a7013d6.svg) Lenny  - say a secret phrase<br>
 :frog: o shit waddup! - say a secret phrase<br>
 :boat: Shipgirl - say a secret phrase<br>
 :memo: Chef - do a specific action<br>
