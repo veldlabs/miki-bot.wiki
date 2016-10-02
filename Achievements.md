@@ -1,8 +1,8 @@
 ###General Achievements
 Contributor - an achievement for the contributors<br> 
 Developer - an achievement for the developer<br>
-Glitch - break Miki, and report in miki-dev<br>
-Helper - helping me around in the Miki server<br>
+Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
+Helper - helping me around in the Miki server **No Longer Obtainable**<br>
 Donator - Donate and add your id or name#identifier in extra information<br>
 Informed - use the `>info` command<br>
 
