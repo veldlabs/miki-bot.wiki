@@ -1,13 +1,13 @@
 ###General Achievements
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
 ![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer<br>
-:space_invader: Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
-:moneybag: Donator - Donate and add your id or name#identifier in extra information<br>
-:books: Informed - use the `>info` command<br>
+![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
+![](http://i.imgur.com/610yhHu.png) Donator - Donate and add your id or name#identifier in extra information<br>
+![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
 
 ###Leaderboards Achievements
-:crown: Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
-:shield: Guardian - Reach the leaderboards. **No Longer Obtainable**<br>
+![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
+![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards. **No Longer Obtainable**<br>
 
 ###Level Achievements
 Novice - get level 3<br>
