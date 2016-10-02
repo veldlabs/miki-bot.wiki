@@ -2,7 +2,6 @@
 :star: Contributor - an achievement for the contributors<br> 
 :star2: Developer - an achievement for the developer<br>
 :space_invader: Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
-Helper - helping me around in the Miki server **No Longer Obtainable**<br>
 :moneybag: Donator - Donate and add your id or name#identifier in extra information<br>
 :books: Informed - use the `>info` command<br>
 
