@@ -8,3 +8,6 @@
 
 **Q:** How to gain xp? <br>
 **A:** Whenever a player messages, Miki grants experience based on a few factors. Time of the message. If the message is too swiftly sent after another, Miki won't grant any experience.
+
+**Q:** Does Miki have music? <br>
+**A:** Miki will have music when reaches $250 per month on Patreon. See [https://www.patreon.com/mikibot](https://www.patreon.com/mikibot) for more info.
