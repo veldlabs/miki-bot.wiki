@@ -2,3 +2,9 @@
 
 **Q:** How you to use bot? <br>
 **A:** Type `>help` to get commands for the bot. If you need further explanations, go to the Documentation which is in #info of the main Miki server.
+
+**Q:** How to get list of commands? <br>
+**A:** Same answer as the one above.
+
+**Q:** How to gain xp? <br>
+**A:** Whenever a player messages, Miki grants experience based on a few factors. Time of the message. If the message is too swiftly sent after another, Miki won't grant any experience.
