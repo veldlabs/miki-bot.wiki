@@ -4,7 +4,7 @@
 ![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
 ![](http://i.imgur.com/610yhHu.png) Donator - Donate and add your id or name#identifier in extra information<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
- Survivor - Special achievement that is obtainable by talking before November 1, 2016<br>
+![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before November 1, 2016<br>
 
 ###Leaderboards Achievements
 ![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
