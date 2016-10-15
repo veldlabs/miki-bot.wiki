@@ -24,3 +24,5 @@
 ![](http://i.imgur.com/akhH3oJ.png) Chef - do a specific action<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
+:fire: Survivor - survived Veld's fuck up<br>
+
