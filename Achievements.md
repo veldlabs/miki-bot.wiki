@@ -4,6 +4,7 @@
 ![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
 ![](http://i.imgur.com/610yhHu.png) Donator - Donate and add your id or name#identifier in extra information<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
+:fire: Survivor - Special achievement that is obtainable by talking before the  <br>
 
 ###Leaderboards Achievements
 ![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
@@ -24,5 +25,5 @@
 ![](http://i.imgur.com/akhH3oJ.png) Chef - do a specific action<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
-:fire: Survivor - survived Veld's fuck up<br>
+
 
