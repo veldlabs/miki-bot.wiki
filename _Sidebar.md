@@ -6,7 +6,6 @@
 * [FAQ](https://github.com/velddev/miki/wiki/FAQ)
  
 ### Modules
-* [Misc] (https://github.com/velddev/miki/wiki/Misc)
 * [Actions](https://github.com/velddev/miki/wiki/Actions)
 * [Accounts](https://github.com/velddev/miki/wiki/Accounts)
 * [Achievements](https://github.com/velddev/miki/wiki/Achievements)
