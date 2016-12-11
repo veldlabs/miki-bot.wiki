@@ -5,7 +5,7 @@
 ![](http://i.imgur.com/PGPZGY0.png) Donator - Donate and add your id or name#identifier in extra information<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
 ![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before **a certain date**.<br>
-![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times. B-ba-baka Hentai.
+![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times. B-ba-baka Hentai.<br>
 
 ###Leaderboards Achievements
 ![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
@@ -18,6 +18,12 @@
 ![](http://i.imgur.com/wIPYlZ7.png) Expert - get level 15<br>
 ![](http://i.imgur.com/JV2ipos.png) Sage - get level 16<br>
 ![](http://i.imgur.com/xUriTgr.png) Master - get level 25<br>
+
+###Money Achievements
+![](http://i.imgur.com/4pRpWNW.png) Loaded - 10K+ Mekos<br>
+![](http://i.imgur.com/5Ml1fj5.png) Rich - 50K+ Mekos<br>
+![](http://i.imgur.com/HWOmJs0.png) Minted - 125K+ Mekos<br>
+![](http://i.imgur.com/5yx1bQq.png) Meko Millionaire - 1M+ Mekos(Simply donate to Veld to get these achievements as soon as possible, Monopoly money is acceptable)<br>
 
 ###Secret Achievements
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase<br>
