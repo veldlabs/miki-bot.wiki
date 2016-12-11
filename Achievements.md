@@ -5,6 +5,7 @@
 ![](http://i.imgur.com/610yhHu.png) Donator - Donate and add your id or name#identifier in extra information<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
 ![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before **a certain date**.<br>
+![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times. Baka Hentai.
 
 ###Leaderboards Achievements
 ![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
