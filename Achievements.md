@@ -23,7 +23,7 @@
 ![](http://i.imgur.com/4pRpWNW.png) Loaded - 10K+ Mekos<br>
 ![](http://i.imgur.com/5Ml1fj5.png) Rich - 50K+ Mekos<br>
 ![](http://i.imgur.com/HWOmJs0.png) Minted - 125K+ Mekos<br>
-![](http://i.imgur.com/5yx1bQq.png) Meko Millionaire - 1M+ Mekos(Simply donate to Veld to get these achievements as soon as possible, Monopoly money is acceptable)<br>
+![](http://i.imgur.com/5yx1bQq.png) Meko Millionaire - 1M+ Mekos (Simply donate to Veld to get these achievements as soon as possible, Monopoly money is acceptable)<br>
 
 ###Secret Achievements
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase<br>
