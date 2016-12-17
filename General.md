@@ -22,4 +22,4 @@ Command and Syntax | Description | Usage
 `>pasta new <single word><content>`  | Makes a copypasta | `>pasta Veld Best developer ever :smirk: `
 `>pasta delete <name of pasta>` | Have you ever created an embarrassing pasta? Simply use this command to delete it | `>pasta delete MyFacebookPassword`
 `>pasta edit <name of pasta><content>` | Have you ever misspell something while writing your own pasta? Simply use this command to delete it | `>pasta edit MyFacebookPassword **********`
-`>pasta who <name of pasta>` | Have you ever want to check out who created that cool pasta? :dark_sunglasses: Simply use this command to find out but it can only track pasta made after December 10, 2016.| `>pasta who dirtyPasta`
+`>pasta who <name of pasta>` | Have you ever want to check out who created that cool pasta? :dark_sunglasses: Simply use this command to find out but it can only track pasta made after December 10, 2016.| `>pasta who PastaCommands`
