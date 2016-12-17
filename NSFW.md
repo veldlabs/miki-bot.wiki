@@ -5,6 +5,6 @@ Command and syntax | Description | Usage
 `>ecchi <tag>`  | Returns an ecchi image from gelbooru according to related tags | `>ecchi Miki`
 
 
-If you don't want people to use `>nsfw` or `>ecchi`, simply type `>channel disable nsfw` or `>channel disable ecchi` on the channel you don't want people to use `>nsfw` or `>ecchi` on. <br>
-If you want to disable it throughout the whole server, type `>server disable nsfw` or `>server disable ecchi`<br>
-If you want to reactivate `>nsfw` or `>ecchi`, simply type `>server enable nsfw.` and `>server enable ecchi` or `>channel enable nsfw.` and `>channel enable ecchi` <br>
+If you don't want people to use `>nsfw` or `>ecchi`, simply type `>channel disable command nsfw` or `>channel disable command ecchi` on the channel you don't want people to use `>nsfw` or `>ecchi` on. <br>
+If you want to disable it throughout the whole server, type `>server disable command nsfw` or `>server disable command ecchi`<br>
+If you want to reactivate `>nsfw` or `>ecchi`, simply type `>server enable command nsfw.` and `>server enable command ecchi` or `>channel enable nsfw.` and `>channel enable ecchi` <br>
