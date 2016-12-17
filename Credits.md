@@ -12,6 +12,5 @@ Florestina<br>
 Rie<br>
 Rosie<br>
 
-##Documentation<br>
-Veld<br>
+##~~Slave~~Documentation<br>
 xRappy<br>
