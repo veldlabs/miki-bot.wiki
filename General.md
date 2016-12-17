@@ -10,7 +10,14 @@ Command and Syntax | Description | Usage
 `>donate` | Donate command will link you to a patreon link (https://www.patreon.com/mikibot) | `>donate`
 `>urban <phrase>` | Searches the phrase on Urban Dictionary | `>urban fam`
 `>pick <choice 1>,<choice2>,...` | Miki chooses something out of a certain list of choices specified | `>pick up your glasses` or `>pick homework,games,sleep`
+`>chat <dialogue>` or `@Miki <dialogue>`  | Chats with Mikibot  | `>chat are you real?` or `@Miki are you real?`
+
+#Pasta Commands
+Commands regarding copypasta.
+
+Command and Syntax | Description | Usage
+----------------|--------------|-------
 `>pasta search <keywords>`  | Searches a copypasta on pasta database. | `>pasta search dank_meme`
 `>pasta <keywords>`  | Uses a copypasta | `>pasta haha`
 `>pasta new <single word><content>`  | Makes a copypasta | `>pasta Veld Best developer ever :smirk: `
-`>chat <dialogue>` or `@Miki <dialogue>`  | Chats with Mikibot  | `>chat are you real?` or `@Miki are you real?`
+`>pasta delete <name of pasta> | Have you ever created an embarrassing pasta? Simply use this command to delete it | `>pasta delete FacebookPassword`
