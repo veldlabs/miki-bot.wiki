@@ -5,7 +5,7 @@ Profiles is one big module that keeps track of anything related to your account.
 Leaderboards returns the top 10 users with the highest level.<br> 
 
 `>leaderboards` - returns top 10 global users<br>
-`>leaderboards money` - returns top 10 global users for the amount of Mekos they have.<br>
+`>leaderboards mekos` - returns top 10 global users for the amount of Mekos they have.<br>
 `>leaderboards commands` - returns top 10 global users for the number of commands they use.<br>
 
 ##Profile
