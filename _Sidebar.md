@@ -16,3 +16,4 @@
 * [Patreon] (https://github.com/velddev/miki/wiki/Patreon)
 * [Marriage](https://github.com/velddev/miki/wiki/Marriage)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
+* [Welcome Messages](https://github.com/velddev/miki/wiki/WelcomeMessages)
