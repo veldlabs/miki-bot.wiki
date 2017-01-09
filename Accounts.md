@@ -18,6 +18,7 @@ Profile shows all information about your account.
 Commands that involve the use of ~~drugs~~ Mekos.<br>
 
 `>daily` - gives you a daily reward of 100 Mekos (24 hour cooldown).
+`>give` - gives mekos to another person.
 
 #events
 ##OnMessage
