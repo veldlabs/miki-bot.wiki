@@ -14,3 +14,6 @@
 
 **Q:** Does Miki have music? <br>
 **A:** Miki will have music when reaches $250 per month on Patreon. See [https://www.patreon.com/mikibot](https://www.patreon.com/mikibot) for more info.
+
+**Q:** I messed up when I did the `>prefix` command, what do I do? <br>
+**A:** Simply do `miki.prefix >`
