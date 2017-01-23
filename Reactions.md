@@ -5,4 +5,4 @@ Command and syntax | Description | Usage
 ----------------|--------------|-------
 `>confused`  | Shows a picture of anime girl confused because she is lost. | `>confused`
 `>pout`  | Shows a picture of anime girl pouting because she sad. | `>pout`
-`>smug`  | Shows a picture of anime girl being smug because she thinks shes good. | `>smug`
+`>smug`  | Shows a picture of anime girl being smug because she thinks shes too good. | `>smug`
