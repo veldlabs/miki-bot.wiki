@@ -2,11 +2,11 @@
 Profiles is one big module that keeps track of anything related to your account.
 
 ##Leaderboards
-Leaderboards returns the top 10 users with the highest level.<br> 
+Leaderboards returns the top 10 global users based on selected command switches:<br> 
 
-`>leaderboards` - returns top 10 global users<br>
-`>leaderboards mekos` - returns top 10 global users for the amount of Mekos they have.<br>
-`>leaderboards commands` - returns top 10 global users for the number of commands they use.<br>
+`>leaderboards` - returns top 10 global users sorted by the amount of Exp they have.<br>
+`>leaderboards mekos` - returns top 10 global users sorted by the amount of Mekos they have.<br>
+`>leaderboards commands` - returns top 10 global users sorted by the number of commands they have used.<br>
 
 ##Profile
 Profile shows all information about your account.
