@@ -13,6 +13,7 @@
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
 * [General](https://github.com/velddev/miki/wiki/General)
 * [Patreon] (https://github.com/velddev/miki/wiki/Patreon)
+* [Reactions] (https://github.com/velddev/miki/wiki/Reactions)
 * [Marriage](https://github.com/velddev/miki/wiki/Marriage)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
 * [Welcome Messages](https://github.com/velddev/miki/wiki/WelcomeMessages)
