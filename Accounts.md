@@ -17,10 +17,10 @@ Profile shows all information about your account.
 ##Money Commands
 Commands that involve the use of ~~drugs~~ Mekos.<br>
 
-`>daily` - gives you a daily reward of 100 Mekos (24 hour cooldown).
-`>give` - gives mekos to another person.
+`>daily` - gives you a daily reward of 100 Mekos (24 hour cooldown).<br>
+`>give @user 100` - gives mekos to another person.
 
-#events
+#Events
 ##OnMessage
 ###Granting experience
 Whenever a player messages, Miki grants experience based on a few factors. Time of the message. If the message is too swiftly sent after another, Miki won't grant any experience.
