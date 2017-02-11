@@ -18,7 +18,20 @@ Profile shows all information about your account.
 Commands that involve the use of ~~drugs~~ Mekos.<br>
 
 `>daily` - gives you a daily reward of 100 Mekos (24 hour cooldown).<br>
-`>give @user 100` - gives mekos to another person.
+`>give @user <amount>` - gives mekos to another person.
+`>slots <amount>` - gamble mekos to get more mekos.
+###Slot Win Values:
+2 cherry = 10% won
+2 pomegranate = 20% won 
+3 pomegranate = 60% won
+2 strawberry =  40% won
+3 strawberry = 120% won
+2 pineapple = 60% won
+3 pineapple = 180% won
+2 grapes = 100% won
+3 grapes = 300% won
+3 stars = 500% won
+Anything else: 0% won. you're just that bad.
 
 #Events
 ##OnMessage
