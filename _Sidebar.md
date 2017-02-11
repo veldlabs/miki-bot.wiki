@@ -8,6 +8,7 @@
 ### Modules
 * [Actions](https://github.com/velddev/miki/wiki/Actions)
 * [Accounts](https://github.com/velddev/miki/wiki/Accounts)
+* [Setting](https://github.com/velddev/miki/wiki/Settings)
 * [Achievements](https://github.com/velddev/miki/wiki/Achievements)
 * [Admin](https://github.com/velddev/miki/wiki/Admin)
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
