@@ -31,7 +31,7 @@ Commands that involve the use of ~~drugs~~ Mekos.<br>
 2 grapes = 100% won <br>
 3 grapes = 300% won <br>
 3 stars = 500% won <br>
-Anything else: 0% won. you're just that bad.
+Anything else: 0% won. You're just that bad.
 
 #Events
 ##OnMessage
