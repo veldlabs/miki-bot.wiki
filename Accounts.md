@@ -21,16 +21,16 @@ Commands that involve the use of ~~drugs~~ Mekos.<br>
 `>give @user <amount>` - gives mekos to another person.
 `>slots <amount>` - gamble mekos to get more mekos.
 ###Slot Win Values:
-2 cherry = 10% won
-2 pomegranate = 20% won 
-3 pomegranate = 60% won
-2 strawberry =  40% won
-3 strawberry = 120% won
-2 pineapple = 60% won
-3 pineapple = 180% won
-2 grapes = 100% won
-3 grapes = 300% won
-3 stars = 500% won
+2 cherry = 10% won <br>
+2 pomegranate = 20% won <br>
+3 pomegranate = 60% won <br>
+2 strawberry =  40% won <br>
+3 strawberry = 120% won <br>
+2 pineapple = 60% won <br>
+3 pineapple = 180% won <br>
+2 grapes = 100% won <br>
+3 grapes = 300% won <br>
+3 stars = 500% won <br>
 Anything else: 0% won. you're just that bad.
 
 #Events
