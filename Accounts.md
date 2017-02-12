@@ -5,6 +5,7 @@ Profiles is one big module that keeps track of anything related to your account.
 Leaderboards returns the top 10 global users based on selected command switches:<br> 
 
 `>leaderboards` - returns top 10 global users sorted by the amount of Exp they have.<br>
+`>leaderboards local` - returns top 10 users in your server sorted by the amount of Exp they have.<br>
 `>leaderboards mekos` - returns top 10 global users sorted by the amount of Mekos they have.<br>
 `>leaderboards commands` - returns top 10 global users sorted by the number of commands they have used.<br>
 
