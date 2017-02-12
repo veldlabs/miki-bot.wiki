@@ -23,3 +23,5 @@ Command and Syntax | Description | Usage
 `>pasta delete <name of pasta>` | Have you ever created an embarrassing pasta? Simply use this command to delete it | `>pasta delete MyFacebookPassword`
 `>pasta edit <name of pasta><content>` | Have you ever misspell something while writing your own pasta? Simply use this command to delete it | `>pasta edit MyFacebookPassword **********`
 `>pasta who <name of pasta>` | Have you ever want to check out who created that cool pasta? :dark_sunglasses: Simply use this command to find out but it can only track pasta made after December 10, 2016.| `>pasta who PastaCommands`
+`>pasta upvote <name of pasta>` | Upvote a pasta. | `>pasta upvote VeldSugarDaddy`
+`>pasta downvote <name of pasta>` | Downvote a pasta. | `>pasta downvote memes`
