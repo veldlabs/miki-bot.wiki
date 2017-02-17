@@ -27,9 +27,7 @@ Commands that involve the use of ~~drugs~~ Mekos.<br>
 3 pomegranate = 60% won <br>
 2 strawberry =  40% won <br>
 3 strawberry = 120% won <br>
-2 pineapple = 60% won <br>
 3 pineapple = 180% won <br>
-2 grapes = 100% won <br>
 3 grapes = 300% won <br>
 3 stars = 500% won <br>
 Anything else: 0% won. You're just that bad.
