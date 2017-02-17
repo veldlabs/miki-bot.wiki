@@ -16,9 +16,9 @@ Profile shows all information about your account.
 `>profile @Veld` - shows the mentioned person's profile<br>
 
 ##Money Commands
-Commands that involve the use of ~~drugs~~ Mekos.<br>
+Commands that involve the use of Mekos.<br>
 
-`>daily` - gives you a daily reward of 100 Mekos (24 hour cooldown).<br>
+`>daily` - gives you a daily reward of 100 Mekos (23 hour cooldown).<br>
 `>give @user <amount>` - gives mekos to another person. <br>
 `>slots <amount>` - gamble mekos to get more mekos. See **Slot Win Values** for win payouts. <br>
 ###Slot Win Values:
