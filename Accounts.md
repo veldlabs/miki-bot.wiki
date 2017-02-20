@@ -26,8 +26,6 @@ Commands that involve the use of Mekos.<br>
 3 cherry = 60% won <br>
 2 tangerines = 60% won <br>
 3 tangerines = 90% won <br>
-2 pomegranate = 20% won <br>
-3 pomegranate = 60% won <br>
 2 strawberry =  40% won <br>
 3 strawberry = 120% won <br>
 3 pineapple = 200% won <br>
