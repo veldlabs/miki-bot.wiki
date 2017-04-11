@@ -1,4 +1,7 @@
-##NSFW
+## NSFW
+
+Warning, this module will be deleted in the next update.
+
 Command and syntax | Description | Usage
 ----------------|--------------|-------
 `>nsfw <tag>` | Returns a gelbooru image according to related tags.| `>nsfw 1girl `
