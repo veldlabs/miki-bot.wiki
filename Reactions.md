@@ -1,4 +1,4 @@
-#Reactions
+# Reactions
 Reactions is a module that shows you a picture of an anime girl doing some emotion ( ͡° ͜ʖ ͡°) .
 
 Command and syntax | Description | Usage
