@@ -1,4 +1,4 @@
-##Marriage
+## Marriage
 Command and syntax | Description | Usage
 ----------------|--------------|-------
 `>marry [@user]` | Propose to someone | `>marry @HotGrill`
