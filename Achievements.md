@@ -1,4 +1,4 @@
-###General Achievements
+### General Achievements
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
 ![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer. Only Rappy and Veld have gotten it.<br>
 ![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
@@ -7,11 +7,11 @@
 ![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before a certain date. **No Longer Obtainable**.<br>
 ![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times.<br>
 
-###Leaderboards Achievements
+### Leaderboards Achievements
 ![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
 ![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards. **No Longer Obtainable**<br>
 
-###Level Achievements
+### Level Achievements
 ![](http://i.imgur.com/4RBNFHw.png) Novice - get level 3<br>
 ![](http://i.imgur.com/NtMcEKl.png) Intermediate - get level 5<br>
 ![](http://i.imgur.com/Uc7C3tH.png) Experienced - get level 10<br>
@@ -19,13 +19,13 @@
 ![](http://i.imgur.com/JV2ipos.png) Sage - get level 16<br>
 ![](http://i.imgur.com/xUriTgr.png) Master - get level 25<br>
 
-###Money Achievements
+### Money Achievements
 ![](http://i.imgur.com/4pRpWNW.png) Loaded - 10K+ Mekos<br>
 ![](http://i.imgur.com/5Ml1fj5.png) Rich - 50K+ Mekos<br>
 ![](http://i.imgur.com/HWOmJs0.png) Minted - 125K+ Mekos<br>
 ![](http://i.imgur.com/5yx1bQq.png) Meko Millionaire - 1M+ Mekos<br>
 
-###Secret Achievements
+### Secret Achievements
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase<br>
 ![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase<br>
 ![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
