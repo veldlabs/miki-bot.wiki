@@ -1,16 +1,10 @@
 ## Project Lead<br>
 Veld<br>
 
-## Bot Developers<br>
+## Contributors<br>
+Fuzen<br>
 Florestina<br>
 shiW<br>
-Veld<br>
-
-## Web Developers<br>
-Led<br>
-Florestina<br>
-Rie<br>
-Rosie<br>
 
 ## Documentation<br>
 xRappy<br>
