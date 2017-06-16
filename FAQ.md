@@ -28,7 +28,7 @@
 **A:** Miki will have music when it reaches $250 per month on Patreon. See https://www.patreon.com/mikibot for more info.
 
 **Q:** What are the achievements and how do I get them?<br>
-**A:** (click here)[https://github.com/velddev/miki/wiki/Achievements]
+**A:** [click here](https://github.com/velddev/miki/wiki/Achievements)
 
 **Q:** Is there a way to see all of Miki's commands? <br>
 **A:** Type >help to be DM'd the list of commands. Type >help [command] for specific command tips.
