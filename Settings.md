@@ -1,4 +1,5 @@
 ## Settings
 Command and syntax | Description | Usage
 ----------------|--------------|-------
-`>togglepm` | Toggle Miki PMs | `>togglepm`
+`>toggledm` | Toggle Miki DMs | `>toggledm`
+`>toggleguildnotifications | Toggle miki's messages without permission | `>toggleguildnotifications`
