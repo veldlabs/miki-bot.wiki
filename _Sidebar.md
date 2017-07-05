@@ -12,7 +12,6 @@
 * [Admin](https://github.com/velddev/miki/wiki/Admin)
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
 * [General](https://github.com/velddev/miki/wiki/General)
-* [Marriage](https://github.com/velddev/miki/wiki/Marriage)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
 * [Patreon](https://github.com/velddev/miki/wiki/Patreon)
 * [Reactions](https://github.com/velddev/miki/wiki/Reactions)
