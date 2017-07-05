@@ -10,6 +10,7 @@
 * [Achievements](https://github.com/velddev/miki/wiki/Achievements)
 * [Actions](https://github.com/velddev/miki/wiki/Actions)
 * [Admin](https://github.com/velddev/miki/wiki/Admin)
+* [Experimental](https://github.com/velddev/miki/wiki/Experimental)
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
 * [General](https://github.com/velddev/miki/wiki/General)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
