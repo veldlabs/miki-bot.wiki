@@ -3,14 +3,14 @@ Actions are basic functions to communicate with other players.
 
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
-`>cake <something/someone>`  | Miki gives you cake or you give cake to someone/something. | `>cake`, `>cake chair`, `>cake @Fuzen`
-`>cuddle <something/someone>`     | Miki cuddles with you or you cuddle with someone/something | `>cuddle`, `>cuddle teddy bear`, or `>cuddle @Veld`
-`>glare <something/someone>`     | Miki glares at you or you glare at someone/something | `>glare`, `>glare at your friend`, or `>glare @Veld`
-`>highfive <something/someone>`     | Miki highfives you or you highfive someone/something | `>highfive`, `>highfive bro`, or `>highfive @Veld`
-`>hug <something/someone>`     | Miki hugs you or you hug someone/something | `>hug`, `>hug dad`, or `>hug @Veld`
-`>kiss <something/someone>`     | Miki kisses you or you kiss someone/something | `>kiss`, `>kiss someone`, or `>kiss @Veld`
-`>pat <something/someone>`     | Miki pats you or you pat someone/something | `>pat`, `>pat doge`, or `>pat @Veld`
-`>pet <something/someone>`  | Miki pets you or you pet someone/something | `>pet`, `>pet cat`, or `>pet @Veld`
-`>poke <something/someone>`     | Miki pokes you or you poke someone/something | `>poke`, `>poke your friend`, or `>poke @Veld`
-`>punch <something/someone>`     | Miki punches you or you punch someone/something | `>punch`, `>punch doge`, or `>punch @Veld because he's a masochist`
-`>slap <something/someone>`     | Miki slaps you or you slap someone/something | `>slap`, `>slap Charizard`, or `>slap @Veld`
+`>cake [something/someone]`  | Miki gives you cake or you give cake to someone/something. | `>cake`, `>cake chair`, `>cake @Fuzen`
+`>cuddle [something/someone]`     | Miki cuddles with you or you cuddle with someone/something | `>cuddle`, `>cuddle teddy bear`, or `>cuddle @Veld`
+`>glare [something/someone]`     | Miki glares at you or you glare at someone/something | `>glare`, `>glare at your friend`, or `>glare @Veld`
+`>highfive [something/someone]`     | Miki highfives you or you highfive someone/something | `>highfive`, `>highfive bro`, or `>highfive @Veld`
+`>hug [something/someone]`     | Miki hugs you or you hug someone/something | `>hug`, `>hug dad`, or `>hug @Veld`
+`>kiss [something/someone]`     | Miki kisses you or you kiss someone/something | `>kiss`, `>kiss someone`, or `>kiss @Veld`
+`>pat [something/someone]`     | Miki pats you or you pat someone/something | `>pat`, `>pat doge`, or `>pat @Veld`
+`>pet [something/someone]`  | Miki pets you or you pet someone/something | `>pet`, `>pet cat`, or `>pet @Veld`
+`>poke [something/someone]`     | Miki pokes you or you poke someone/something | `>poke`, `>poke your friend`, or `>poke @Veld`
+`>punch [something/someone]`     | Miki punches you or you punch someone/something | `>punch`, `>punch doge`, or `>punch @Veld because he's a masochist`
+`>slap [something/someone]`     | Miki slaps you or you slap someone/something | `>slap`, `>slap Charizard`, or `>slap @Veld`
