@@ -13,7 +13,7 @@ Leaderboards returns the top 10 global users based on selected command switches:
 Profile shows all information about your account.
 
 `>profile` - shows your profile<br>
-`>profile @Veld` - shows the mentioned person's profile<br>
+`>profile <@user>` - shows the mentioned person's profile<br>
 
 ## Marriage Commands
 Marriage-related commands.
