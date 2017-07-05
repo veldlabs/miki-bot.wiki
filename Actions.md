@@ -1,4 +1,4 @@
-#Actions
+# Actions
 Actions are basic functions to communicate with other players.
 
 Command and Syntax | Description | Usage
