@@ -18,11 +18,11 @@ Profile shows all information about your account.
 ## Marriage Commands
 Marriage-related commands.
 
-`>marry @user` - Propose to someone.
-`>declinemarriage @user` - Declines the person's proposal. :^(
-`>acceptmarriage @user` - Accepts the person's proposal. :^)
+`>marry <@user>` - Propose to someone.
+`>declinemarriage <@user>` - Declines the person's proposal. :^(
+`>acceptmarriage <@user>` - Accepts the person's proposal. :^)
 `>showproposals` - Shows who you proposed to and who you're getting proposed by.
-`>divorce @user` - Divorces the person you're married to. If the person left the server and is no longer mention-able, you can do `>divorce <name of the user shown in your profile`
+`>divorce <@user>` - Divorces the person you're married to. If the person left the server and is no longer mention-able, you can do `>divorce <name of the user shown in your profile`
 
 ## Database Commands
 Database-related command.
