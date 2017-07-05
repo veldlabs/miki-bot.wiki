@@ -7,7 +7,6 @@ Command and Syntax | Description | Usage
 `>prune` | Removes all messages in the last 100 messages. | `>prune`
 `>prune <amount>` | Removes all messages in the last X messages. | `>prune 15`
 `>prune <amount> <@user>` | Removes all messages in the last X messages from a certain user. | `>prune 15 @Rappy`
-`>prefix` | Change the command prefix for that server | `>prefix /`
 `>softban <@user> [reason]` | Bans the user and unbans the user immediately after. | `>softban @IA`
 
 # Command/Module Management
