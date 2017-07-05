@@ -14,6 +14,7 @@
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
 * [General](https://github.com/velddev/miki/wiki/General)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
+* [Pasta](https://github.com/velddev/miki/wiki/Pasta)
 * [Patreon](https://github.com/velddev/miki/wiki/Patreon)
 * [Reactions](https://github.com/velddev/miki/wiki/Reactions)
 * [Settings](https://github.com/velddev/miki/wiki/Settings)
