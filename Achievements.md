@@ -1,6 +1,7 @@
+**These achievements are a little buggy and may not show in profile** <br>
 ### General Achievements
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
-![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer. Only Rappy and Veld have gotten it.<br>
+![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer. Only xRappy (by accident) and Veld have gotten it.<br>
 ![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
 ![](http://i.imgur.com/PGPZGY0.png) Donator - Donate and add your id or name#identifier in extra information<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
