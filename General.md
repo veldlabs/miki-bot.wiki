@@ -11,6 +11,6 @@ Command and Syntax | Description | Usage
 `>info`  | Info command shows info about the bot, mainly just the software used and a small credits.| `>info`
 `>invite` | Miki will PM you a bot invitation link. |`>invite`
 `>ping`  | Ping command shows your ping to the bot/server. | `>ping`
-`>prefix <prefix> | Changes the command prefix for the bot in that server. | `>prefix /`
+`>prefix <prefix>` | Changes the command prefix for the bot in that server. | `>prefix /`
 `>urban <phrase>` | Searches the phrase on Urban Dictionary | `>urban fam`
 `>whois [@user]` | Displays user stats such as when he/she joined the server | `>whois`, `whois @Veld`
