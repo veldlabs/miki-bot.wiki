@@ -1,13 +1,14 @@
 # Admin Commands
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
-`>ban @person`    | Bans someone from the server. | `>ban @xRappy`
-`>kick @person`    | Kicks someone from the server. | `>kick @xRappy`
-`>prefix` | Change the command prefix for that server | `>prefix /`
+`>ban <@user> [reason]`    | Bans someone from the server. | `>ban @xRappy`
+`>clean` | Removes all messages in the last 100 messages from Miki. | `>clean`
+`>kick <@user> [reason]`    | Kicks someone from the server. | `>kick @xRappy`
 `>prune` | Removes all messages in the last 100 messages. | `>prune`
 `>prune <amount>` | Removes all messages in the last X messages. | `>prune 15`
-`>prune <amount> <user>` | Removes all messages in the last X messages from a certain user. | `>prune 15 @Rappy`
-`>clean` | Removes all messages in the last 100 messages from Miki. | `>clean`
+`>prune <amount> <@user>` | Removes all messages in the last X messages from a certain user. | `>prune 15 @Rappy`
+`>prefix` | Change the command prefix for that server | `>prefix /`
+`>softban <@user> [reason]` | Bans the user and unbans the user immediately after. | `>softban @IA`
 
 # Command/Module Management
 Command and Syntax | Description | Usage
