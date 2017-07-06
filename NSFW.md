@@ -1,5 +1,7 @@
 ## NSFW
 
+ **These commands only work on channels marked as nsfw!!**
+
 Command and syntax | Description | Usage
 ----------------|--------------|-------
 `>gelbooru <tags>` | Returns a gelbooru image according to related tags.| `>gelbooru 1girl `
