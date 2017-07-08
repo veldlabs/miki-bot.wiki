@@ -11,3 +11,5 @@ Command and Syntax | Description | Usage
 `>pasta who <name of pasta>` | Have you ever want to check out who created that cool pasta? :dark_sunglasses: Some pastas might be untrackable because of an accidental reset or how old the pasta is.| `>pasta who PastaCommands`
 `>pasta upvote <name of pasta>` | Upvote a pasta. | `>pasta upvote VeldSugarDaddy`
 `>pasta downvote <name of pasta>` | Downvote a pasta. | `>pasta downvote memes`
+`>pastatop` | Shows top rated pastas.| `>pastatop`
+`>pastapop` | Shows most upvoted pastas. | `>pastapop`
