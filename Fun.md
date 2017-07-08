@@ -15,6 +15,7 @@ Command and syntax | Description | Usage
 `>lewd` | "That's pretty lewd"              | `>lewd`
 `>mania <username>` | Gives Osu! Mania! stats based on username    | `>mania Veld`
 `>osu <username>` | Gives Osu! standard stats based on username  | `>osu NobodyEpic`
+`>remind me to <action> in <time>` | Reminds you to do something in a certain amount of time. | `>remind me to update miki in 2 minutes and 40 seconds`
 `>pick <choice 1>, <choice 2>, [choice 3], ...` | Miki picks one of the choices randomly | `>pick IA, Gumi, Miki`
 `>pun` | Gives a random pun | `>pun`
 `>roll` | Rolls a number between 1-100 | `>roll`
