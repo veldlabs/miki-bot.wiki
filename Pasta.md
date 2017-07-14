@@ -3,13 +3,14 @@ Commands regarding copypasta.
 
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
-`>pasta search <keywords>`  | Searches a copypasta on pasta database. | `>pasta search dank_meme`
+`>createpasta <single word><content>`  | Makes a copypasta | `>createpasta Veld Best developer ever :smirk: `
+`>deletepasta <name of pasta>` | Have you ever created an embarrassing pasta? Simply use this command to delete it | `>deletepasta MyFacebookPassword`
+`>editpasta <name of pasta><content>` | Have you ever misspell something while writing your own pasta? Simply use this command to delete it | `>editpasta MyFacebookPassword **********`
+`>hatepasta <name of pasta>` | Downvote a pasta. | `>hatepasta memes`
+`>infopasta <name of pasta>` | Have you ever want to check out who created that cool pasta? :dark_sunglasses: Some pastas might be untrackable because of an accidental reset or how old the pasta is.| `>infopasta PastaCommands`
+`>lovepasta <name of pasta>` | Upvote a pasta. | `>lovepasta VeldSugarDaddy`
+`>mypasta` | Lists the pastas you created| `>mypasta`
 `>pasta <keywords>`  | Uses a copypasta | `>pasta haha`
-`>pasta new <single word><content>`  | Makes a copypasta | `>pasta Veld Best developer ever :smirk: `
-`>pasta delete <name of pasta>` | Have you ever created an embarrassing pasta? Simply use this command to delete it | `>pasta delete MyFacebookPassword`
-`>pasta edit <name of pasta><content>` | Have you ever misspell something while writing your own pasta? Simply use this command to delete it | `>pasta edit MyFacebookPassword **********`
-`>pasta who <name of pasta>` | Have you ever want to check out who created that cool pasta? :dark_sunglasses: Some pastas might be untrackable because of an accidental reset or how old the pasta is.| `>pasta who PastaCommands`
-`>pasta upvote <name of pasta>` | Upvote a pasta. | `>pasta upvote VeldSugarDaddy`
-`>pasta downvote <name of pasta>` | Downvote a pasta. | `>pasta downvote memes`
-`>pastatop` | Shows top rated pastas.| `>pastatop`
-`>pastapop` | Shows most upvoted pastas. | `>pastapop`
+`>poppasta` | Shows most upvoted pastas. | `>poppasta`
+`>searchpasta <keywords>`  | Searches a copypasta on pasta database. | `>searchpasta dank_meme`
+`>toppasta` | Shows top rated pastas.| `>toppasta`
