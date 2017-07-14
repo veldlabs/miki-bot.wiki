@@ -1,4 +1,4 @@
-# Welcome Messages
+# Event Messages
 This module contains commands regarding welcome or leave messages for your server.
 
 Command and Syntax | Description | Usage
