@@ -11,6 +11,7 @@
 * [Actions](https://github.com/velddev/miki/wiki/Actions)
 * [Admin](https://github.com/velddev/miki/wiki/Admin)
 * [Donator](https://github.com/velddev/miki/wiki/Donator)
+* [Event Messages](https://github.com/velddev/miki/wiki/WelcomeMessages)
 * [Experimental](https://github.com/velddev/miki/wiki/Experimental)
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
 * [General](https://github.com/velddev/miki/wiki/General)
@@ -19,4 +20,4 @@
 * [Patreon](https://github.com/velddev/miki/wiki/Patreon)
 * [Reactions](https://github.com/velddev/miki/wiki/Reactions)
 * [Settings](https://github.com/velddev/miki/wiki/Settings)
-* [Welcome Messages](https://github.com/velddev/miki/wiki/WelcomeMessages)
+
