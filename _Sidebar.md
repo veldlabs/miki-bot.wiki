@@ -12,7 +12,6 @@
 * [Admin](https://github.com/velddev/miki/wiki/Admin)
 * [Donator](https://github.com/velddev/miki/wiki/Donator)
 * [Event Messages](https://github.com/velddev/miki/wiki/EventMessages)
-* [Experimental](https://github.com/velddev/miki/wiki/Experimental)
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
 * [General](https://github.com/velddev/miki/wiki/General)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
