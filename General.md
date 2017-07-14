@@ -10,7 +10,7 @@ Command and Syntax | Description | Usage
 `>help`  | Help command gives you list of modules along with its respective commands. | `>help`
 `>info`  | Info command shows info about the bot, mainly just the software used and a small credits.| `>info`
 `>invite` | Miki will PM you a bot invitation link. |`>invite`
-`>prefix <prefix> | Set command prefix to the <prefix> | `>prefix /`
+`>prefix <prefix>` | Set command prefix to the <prefix> | `>prefix /`
 `>ping`  | Ping command shows your ping to the bot/server. | `>ping`
 `>urban <phrase>` | Searches the phrase on Urban Dictionary | `>urban fam`
 `>whois [@user]` | Displays user stats such as when he/she joined the server | `>whois`, `whois @Veld`
