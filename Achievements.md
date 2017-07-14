@@ -1,4 +1,4 @@
-# These achievements are a little buggy and may not show in profile
+# These achievements are a little buggy and may not show in profile. Not all achievements are updated.
 ### General Achievements
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
 ![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer. Only xRappy (by accident) and Veld have gotten it.<br>
