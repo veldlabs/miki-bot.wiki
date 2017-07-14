@@ -1,7 +1,9 @@
 ## Settings
 Command and syntax | Description | Usage
 ----------------|--------------|-------
-`>setlocale <language>` | Set language of the bot to your preference. **Work In Progress**. Type `>setlocale list` to see all available languages. | `>setlocale es-es`
+`>listlocale` | Shows list of supported languages | `>listlocale`
+`>setlocale <language>` | Set language of the bot to your preference. **Work In Progress**. | `>setlocale es-es`
+`>setprefix <prefix>` | Set command prefix to the <prefix> | `>setprefix /`
 `>toggledm` | Toggle Miki DMs | `>toggledm`
-`>toggleguildnotifications` | Toggle miki's level up messages and etc.| `>toggleguildnotifications`
 `>toggleerrors` | Toggle miki's error messages | `toggleerrors`
+`>toggleguildnotifications` | Toggle miki's level up messages and etc.| `>toggleguildnotifications`
