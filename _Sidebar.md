@@ -14,6 +14,7 @@
 * [Event Messages](https://github.com/velddev/miki/wiki/EventMessages)
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
 * [General](https://github.com/velddev/miki/wiki/General)
+* [Guild Accounts](https://github.com/velddev/miki/wiki/GuildAccounts)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
 * [Pasta](https://github.com/velddev/miki/wiki/Pasta)
 * [Patreon](https://github.com/velddev/miki/wiki/Patreon)
