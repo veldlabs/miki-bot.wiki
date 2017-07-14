@@ -4,6 +4,6 @@ Reactions is a module that shows you a picture of an anime girl doing some emoti
 Command and syntax | Description | Usage
 ----------------|--------------|-------
 `>confused`  | Shows a picture of anime girl confused because she is lost. | `>confused`
-`>lewd` | "That's pretty lewd"              | `>lewd`
+`>lewd` | Shows a picture of anime girl seeing some lewd stuff.         | `>lewd`
 `>pout`  | Shows a picture of anime girl pouting because she is upset. | `>pout`
 `>smug`  | Shows a picture of anime girl being smug because she thinks she is too good. | `>smug`
