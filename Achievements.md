@@ -1,4 +1,3 @@
-# These achievements are a little buggy and may not show in profile. Not all achievements are updated.
 ### General Achievements
 ![](http://i.imgur.com/akhH3oJ.png) Chef - create a `>pasta`<br>
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
