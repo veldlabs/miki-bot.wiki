@@ -6,7 +6,7 @@ Command and Syntax | Description | Usage
 `>avatar [@user]` | Displays your avatar or the mentioned user's avatar. | `>avatar`, `>avatar @xRappy`
 `>calc <expression>`  | Calc command helps you calculate a certain mathematical expression | `>calc (6+2)*3`
 `>donate` | Donate command will link you to a patreon link (https://www.patreon.com/mikibot) | `>donate`
-`>guildinfo` | Displays guild info. **Might be buggy** | `>guildinfo`
+`>guildinfo` | Displays guild info. | `>guildinfo`
 `>help`  | Help command gives you list of modules along with its respective commands. | `>help`
 `>info`  | Info command shows info about the bot, mainly just the software used and a small credits.| `>info`
 `>invite` | Miki will PM you a bot invitation link. |`>invite`
