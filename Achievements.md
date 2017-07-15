@@ -2,7 +2,7 @@
 ### General Achievements
 ![](http://i.imgur.com/akhH3oJ.png) Chef - create a `>pasta`<br>
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
-![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer (and xRappy by accident)<br>
+![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer<br>
 ![](http://i.imgur.com/PGPZGY0.png) Donator - Donate and join the Miki discord server<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
 
