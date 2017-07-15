@@ -11,6 +11,6 @@ Command and Syntax | Description | Usage
 `>lovepasta <name of pasta>` | Upvote a pasta. | `>lovepasta VeldSugarDaddy`
 `>mypasta` | Lists the pastas you created| `>mypasta`
 `>pasta <keywords>`  | Uses a copypasta | `>pasta haha`
-`>poppasta` | Shows most upvoted pastas. | `>poppasta`
+`>poppasta` | Shows most used pastas. | `>poppasta`
 `>searchpasta <keywords>`  | Searches a copypasta on pasta database. | `>searchpasta dank_meme`
 `>toppasta` | Shows top rated pastas.| `>toppasta`
