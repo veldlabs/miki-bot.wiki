@@ -2,15 +2,8 @@
 ### General Achievements
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
 ![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer. Only xRappy (by accident) and Veld have gotten it.<br>
-![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server **No Longer Obtainable**<br>
 ![](http://i.imgur.com/PGPZGY0.png) Donator - Donate and add your id or name#identifier in extra information<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
-![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before a certain date. **No Longer Obtainable**.<br>
-![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times.<br>
-
-### Leaderboards Achievements
-![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards **No Longer Obtainable**<br>
-![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards. **No Longer Obtainable**<br>
 
 ### Level Achievements
 ![](http://i.imgur.com/4RBNFHw.png) Novice - get level 3<br>
@@ -34,4 +27,9 @@
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
 
-
+### No Longer Obtainable
+![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server.
+![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before a certain date.
+![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times.<br>
+![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards.
+![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards.
