@@ -12,6 +12,7 @@ Command and syntax | Description | Usage
 `>dog` | Gives a random picture of a dog. | `>dog`
 `>gif <tags>`  | Searches for a gif on Imgur  | `>gif slap`
 `>img <tags>` | Searches for an image on Imgur    | `>img Florestina`
+`>lunch`   | Woof! Woof! What's for lunch? | `>lunch`
 `>mania <username>` | Gives Osu! Mania! stats based on username    | `>mania Veld`
 `>osu <username>` | Gives Osu! standard stats based on username  | `>osu NobodyEpic`
 `>remind me to <action> in <time>` | Reminds you to do something in a certain amount of time. | `>remind me to update miki in 2 minutes and 40 seconds`
