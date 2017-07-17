@@ -3,6 +3,7 @@ Actions are basic functions to communicate with other players.
 
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
+`>ask [context]`   | Ask someone something. | `>ask @Miki Can I have mekos?`, `>ask for mekos`
 `>cake [something/someone]`  | Miki gives you cake or you give cake to someone/something. | `>cake`, `>cake chair`, `>cake @Fuzen`
 `>cuddle [something/someone]`     | Miki cuddles with you or you cuddle with someone/something | `>cuddle`, `>cuddle teddy bear`, or `>cuddle @Veld`
 `>glare [something/someone]`     | Miki glares at you or you glare at someone/something | `>glare`, `>glare at your friend`, or `>glare @Veld`
