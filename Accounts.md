@@ -49,7 +49,7 @@ Anything else: 0% won. You're just that bad.
 
 ## Other Commands
 Commands that aren't in any category but it is in the `Accounts` module.
-`>rep <@user>` - Give someone reputation points.
+`>rep <@user>` - Give someone reputation points. You can give 3 reputation points per day, and they reset at 12AM in GMT (UK Time).
 `>setrolelevel <level> <role name>` - This means that at a certain level (locally in the server), you will get that role. Only works when Miki has **Manage Roles** permission and you have **Manage Server** permission.
 
 # Events
