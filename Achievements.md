@@ -28,9 +28,8 @@
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
 
 ### Achievement Achievements
-![](http://i.imgur.com/98GL1ZI.png) Underachiever - 3 achievements unlocked
-![](http://i.imgur.com/KArTZlj.png) Achiever - 5 achievements unlocked
-![](http://i.imgur.com/CGg19SK.png) Overachiever - 12 achievements unlocked
+![](http://i.imgur.com/98GL1ZI.png) Underachiever - 3 achievements unlocked<br>
+![](http://i.imgur.com/KArTZlj.png) Achiever - 5 achievements unlocked<br>
 
 ### No Longer Obtainable
 ![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server.<br>
