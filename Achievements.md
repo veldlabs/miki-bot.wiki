@@ -12,6 +12,7 @@
 ![](http://i.imgur.com/wIPYlZ7.png) Expert - get level 15<br>
 ![](http://i.imgur.com/JV2ipos.png) Sage - get level 16<br>
 ![](http://i.imgur.com/xUriTgr.png) Master - get level 25<br>
+![](http://i.imgur.com/l8O5aZz.png) Grand master - get level 50<br>
 
 ### Money Achievements
 ![](http://i.imgur.com/4pRpWNW.png) Loaded - 10K+ Mekos<br>
@@ -25,6 +26,11 @@
 ![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
+
+### Achievement Achievements
+![](http://i.imgur.com/98GL1ZI.png) Underachiever - 3 achievements unlocked
+![](http://i.imgur.com/KArTZlj.png) Achiever - 5 achievements unlocked
+![](http://i.imgur.com/CGg19SK.png) Overachiever - 12 achievements unlocked
 
 ### No Longer Obtainable
 ![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server.<br>
