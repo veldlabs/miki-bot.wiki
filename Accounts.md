@@ -34,18 +34,6 @@ Commands that involve the use of Mekos.<br>
 
 `>daily` - gives you a daily reward of 100 Mekos (23 hour cooldown).<br>
 `>give @user <amount>` - gives mekos to another person. <br>
-`>slots <amount>` - gamble mekos to get more mekos. See **Slot Win Values** for win payouts. <br>
-### Slot Win Values:
-2 cherry = 20% won <br>
-3 cherry = 60% won <br>
-2 tangerines = 60% won <br>
-3 tangerines = 90% won <br>
-2 strawberry =  40% won <br>
-3 strawberry = 120% won <br>
-3 pineapple = 200% won <br>
-3 grapes = 300% won <br>
-3 stars = 600% won <br>
-Anything else: 0% won. You're just that bad.
 
 ## Other Commands
 Commands that aren't in any category but it is in the `Accounts` module.
