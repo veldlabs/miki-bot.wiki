@@ -1,5 +1,6 @@
 ##Games
 Gambling your mekos away.
+
 `>slots <amount>` - gamble mekos to get more mekos. See **Slot Win Values** for win payouts. <br>
 ### Slot Win Values:
 2 cherry = 20% won <br>
