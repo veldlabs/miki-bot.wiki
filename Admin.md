@@ -4,7 +4,6 @@ Command and Syntax | Description | Usage
 `>ban <@user> [reason]`    | Bans someone from the server. | `>ban @xRappy`
 `>clean` | Removes all messages in the last 100 messages from Miki. | `>clean`
 `>kick <@user> [reason]`    | Kicks someone from the server. | `>kick @xRappy`
-`>prune` | Removes all messages in the last 100 messages. | `>prune`
 `>prune <amount>` | Removes all messages in the last X messages. | `>prune 15`
 `>prune <amount> <@user>` | Removes all messages in the last X messages from a certain user. | `>prune 15 @Rappy`
 `>softban <@user> [reason]` | Bans the user and unbans the user immediately after. | `>softban @IA`
