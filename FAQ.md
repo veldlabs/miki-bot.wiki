@@ -7,9 +7,6 @@ These FAQ can be found in the #faq channel of the Miki server.
 **Q:** How do I make miki mention people in greetings?<br>
 **A:** Typing ` -u ` will welcome the user to the server, or you can use ` -um ` to also mention the user when they join.
 
-**Q:** Does Miki have music? <br>
-**A:** Miki will have music when it reaches $250 per month on Patreon. See <https://www.patreon.com/mikibot> for more info.
-
 **Q:** What are the achievements and how do I get them?<br>
 **A:** Literally in the `Achievements` tab of the wiki, silly.
 
