@@ -3,7 +3,7 @@
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
 ![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer<br>
 ![](http://i.imgur.com/PGPZGY0.png) Donator - donate and join the Miki discord server<br>
-![](http://i.imgur.com/Mg7CVQO.png) Don't Touch That! - use a command you don't have permissions for.<br>
+![](http://i.imgur.com/2LE5RuQ.png) Don't Touch That! - use a command you don't have permissions for.<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
 
 ### Level Achievements
