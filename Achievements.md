@@ -27,6 +27,7 @@
 ![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase<br>
 ![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
+![](http://i.imgur.com/v8m0GjG.png) Lonely - display loneliness by doing a certain action <br>
 
 ### Achievement Achievements
 ![](http://i.imgur.com/98GL1ZI.png) Underachiever - 3 achievements unlocked<br>
