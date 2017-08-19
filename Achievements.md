@@ -13,7 +13,8 @@
 ![](http://i.imgur.com/wIPYlZ7.png) Expert - get level 20<br>
 ![](http://i.imgur.com/JV2ipos.png) Sage - get level 30<br>
 ![](http://i.imgur.com/xUriTgr.png) Master - get level 50<br>
-![](http://i.imgur.com/l8O5aZz.png) Legend - get level 75<br>
+![](http://i.imgur.com/l8O5aZz.png) Legend - get level 100<br>
+![](https://emojipedia-us.s3.amazonaws.com/thumbs/120/twitter/103/cherry-blossom_1f338.png) Epic - get level 150<br>
 
 ### Money Achievements
 ![](http://i.imgur.com/4pRpWNW.png) Loaded - 10K+ Mekos<br>
