@@ -25,7 +25,7 @@ Marriage-related commands.
 `>divorce <@user>` - Divorces the person you're married to. If the person left the server and is no longer mention-able, you can do `>divorce <name of the user shown in your profile`
 
 ## Database Commands
-Database-related command.
+Database-related command.<br>
 `>syncname` - If your username isn't the same as the one in the database, do this. <br>
 `>syncavatar` - If your avatar isn't the same as the one in the database, do this.
 
