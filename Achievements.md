@@ -26,7 +26,6 @@
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase<br>
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
 ![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase<br>
-![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/v8m0GjG.png) Lonely - display loneliness by doing a certain action <br>
 
@@ -41,3 +40,4 @@
 ![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server.<br>
 ![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards.<br>
 ![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times.<br>
+![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
