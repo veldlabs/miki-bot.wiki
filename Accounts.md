@@ -36,7 +36,7 @@ Commands that involve the use of Mekos:<br>
 
 `>daily` - gives you a daily reward of 100 Mekos (23 hour cooldown).<br>
 `>give @user <amount>` - gives mekos to another person. <br>
-`>mekos` or `>bal` - checks your balance.
+`>mekos` or `>bal` - checks your balance. <br>
 `>mekos @user` `>bal` - checks other people's balance.
 
 ## Other Commands
