@@ -13,7 +13,7 @@
 * [Donator](https://github.com/velddev/miki/wiki/Donator)
 * [Event Messages](https://github.com/velddev/miki/wiki/EventMessages)
 * [Fun](https://github.com/velddev/miki/wiki/Fun)
-* [Gambling](https://github.com/velddev/miki/wiki/Games)
+* [Gambling](https://github.com/velddev/miki/wiki/Gambling)
 * [General](https://github.com/velddev/miki/wiki/General)
 * [Guild Accounts](https://github.com/velddev/miki/wiki/GuildAccounts)
 * [NSFW](https://github.com/velddev/miki/wiki/NSFW)
