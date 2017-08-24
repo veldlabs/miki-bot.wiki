@@ -13,7 +13,7 @@ Command and Syntax | Description | Usage
 `>prefix`, `miki.prefix` | Displays command prefix for the server. | `>prefix`, `miki.prefix`
 `>ping`  | Ping command shows your ping to the bot/server. | `>ping`
 `>roll` | Returns a random number between 1 and 100)| `>roll`
-`>roll [number]` Returns a random number between 1 and that number | `>roll 60`
+`>roll [number]` | Returns a random number between 1 and that number | `>roll 60`
 `>roll r[number]d[sides]` | Rolls number of dice of x number of sides | `>roll r2d3`
 `>roll [spicy stuff]` | Do math | `roll r2d3+2` (returns 2 3-sided dice + 2 added to the final sum)
 `>urban <phrase>` | Searches the phrase on Urban Dictionary | `>urban fam`
