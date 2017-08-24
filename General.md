@@ -12,5 +12,9 @@ Command and Syntax | Description | Usage
 `>invite` | Miki will PM you a bot invitation link. |`>invite`
 `>prefix`, `miki.prefix` | Displays command prefix for the server. | `>prefix`, `miki.prefix`
 `>ping`  | Ping command shows your ping to the bot/server. | `>ping`
+`>roll [Read Description]`  | `>roll` (returns a random number between 1 and 100)<br>
+`>roll 60` (returns a random number between 1 and 60) <br>
+`>roll r2d3` (returns 2 3-sided dice) <br>
+`>roll r2d3 + 2` (returns 2 3-sided dice + 2 added to the final sum) | In Description 
 `>urban <phrase>` | Searches the phrase on Urban Dictionary | `>urban fam`
 `>whois [@user]` | Displays user stats such as when he/she joined the server | `>whois`, `whois @Veld`
