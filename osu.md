@@ -1,5 +1,5 @@
 ## osu
-Gets osu! stats in a form of signature
+osu! related commands
 
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
