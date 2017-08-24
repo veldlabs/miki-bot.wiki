@@ -1,4 +1,4 @@
-## Games
+## Gambling
 Gambling your mekos away.
 
 `>slots <amount>` - gamble mekos to get more mekos. See **Slot Win Values** for win payouts. <br>
