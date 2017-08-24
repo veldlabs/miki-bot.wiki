@@ -1,4 +1,10 @@
-## Overwatch
-Commands regarding overwatch
+# Overwatch Commands
 
-`>overwatch <user>` - reply with a overwatch stats of the corresponding user
+##Usage 
+
+`>owuser <user#discriminator> [-c:competitive] [-eu|-us|-kr]` 
+
+##Example 
+
+`>owuser Veld#2438` -c gets Veld's most active competitive profile 
+`>owuser Veld#2438` -eu gets Veld's european quickplay profile
