@@ -12,6 +12,6 @@ Command and Syntax | Description | Usage
 # Command/Module Management
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
-`>setevent <command> 1 or 0`  | Sets the state of a command for the **channel** | `>setcommand ping 0`, `>setevent achievements 0`
-`>setmodule <module> 1 or 0`  | Sets the state of a module for the **channel** | `>setmodule accounts 0`
-
+`>setevent <event> 1 or 0`  | Sets the state of an event for the **channel**. | `>setevent achievements 0`
+`>setmodule <module> 1 or 0`  | Sets the state of a module for the **channel**. | `>setmodule accounts 0`
+`>setcommand <command> 1 or 0` | Sets the state of a command for the **channel**. | `>setcommand ping 0`
