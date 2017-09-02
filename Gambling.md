@@ -9,7 +9,7 @@ Gambling your mekos away.
 3 tangerines = 50% won <br>
 2 strawberry =  Break even <br>
 3 strawberry = 100% won <br>
-2 pineapples = Break even
+2 pineapples = Break even <br>
 3 pineapple = 400% won <br>
 2 grapes = 20% won <br>
 3 grapes = 600% won <br>
