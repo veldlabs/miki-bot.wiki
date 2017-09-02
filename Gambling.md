@@ -14,9 +14,9 @@ Gambling your mekos away.
 2 grapes = 20% won <br>
 3 grapes = 600% won <br>
 2 watermelon = 50% won <br>
-3 watermelon = 1000% won <br>
+3 watermelon = 1,000% won <br>
 2 stars = 200% won <br>
-3 stars = 1200% won <br>
+3 stars = 1,200% won <br>
 Anything else: 0% won. You're just that bad.
 
 `>blackjack <amount>` - Bet <amount> in a game of blackjack. Note: ties favour Miki.<br>
