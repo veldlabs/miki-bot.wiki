@@ -16,6 +16,9 @@ Command and syntax | Description | Usage
 `>pick <choice 1>, <choice 2>, [choice 3], ...` | Miki picks one of the choices randomly | `>pick IA, Gumi, Miki`
 `>pun` | Gives a random pun | `>pun`
 `>remind me to <action> in <time>` | Reminds you to do something in a certain amount of time. | `>remind me to update miki in 2 minutes and 40 seconds`
-`>roll` | Rolls a number between 1-100 | `>roll`
+`>roll` | Returns a random number between 1 and 100)| `>roll`
+`>roll [number]` | Returns a random number between 1 and that number | `>roll 60`
+`>roll r[number]d[sides]` | Rolls number of dice of x number of sides | `>roll r2d3`
+`>roll [spicy stuff]` | Do math | `roll r2d3+2` (returns 2 3-sided dice + 2 added to the final sum)
 `>roulette` | Picks a random user from member list | `>roulette`
 `>safe <tags>` | Returns a 'safe for work' image based on your tags. To exclude some tags, write `-<tag>` | `>safe kancolle` or `>safe -loli`
