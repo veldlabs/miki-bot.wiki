@@ -3,15 +3,20 @@ Gambling your mekos away.
 
 `>slots <amount>` - gamble mekos to get more mekos. See **Slot Win Values** for win payouts. <br>
 ### Slot Win Values:
-2 cherry = 20% won <br>
-3 cherry = 60% won <br>
-2 tangerines = 60% won <br>
-3 tangerines = 90% won <br>
-2 strawberry =  40% won <br>
-3 strawberry = 120% won <br>
-3 pineapple = 200% won <br>
-3 grapes = 300% won <br>
-3 stars = 600% won <br>
+2 cherry = 50% return on bet <br>
+3 cherry = Break even <br>
+2 tangerines = 80% return on bet <br>
+3 tangerines = 50% won <br>
+2 strawberry =  Break even <br>
+3 strawberry = 100% won <br>
+2 pineapples = Break even
+3 pineapple = 400% won <br>
+2 grapes = 20% won <br>
+3 grapes = 600% won <br>
+2 watermelon = 50% won <br>
+3 watermelon = 1000% won <br>
+2 stars = 200% won <br>
+3 stars = 1200% won <br>
 Anything else: 0% won. You're just that bad.
 
 `>blackjack <amount>` - Bet <amount> in a game of blackjack. Note: ties favour Miki.<br>
