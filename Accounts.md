@@ -23,9 +23,9 @@ Database-related command:<br>
 `>syncavatar` - If your avatar isn't the same as the one in the database, do this.
 
 ## Money Commands
-Commands that involve the use of Mekos:<br>
+Commands that involve the use of mekos:<br>
 
-`>daily` - gives you a daily reward of 100 Mekos (23 hour cooldown).<br>
+`>daily` - gives you a daily reward of 100 mekos (23 hour cooldown).<br>
 `>give @user <amount>` - gives mekos to another person. <br>
 `>mekos` or `>bal` - checks your balance. <br>
 `>mekos @user` or `>bal @user` - check another person's balance.
