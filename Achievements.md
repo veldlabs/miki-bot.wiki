@@ -23,9 +23,9 @@
 ![](http://i.imgur.com/5yx1bQq.png) Meko Millionaire - 1M+ Mekos<br>
 
 ### Secret Achievements
-![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase<br>
+![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase (disabled)<br>
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
-![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase<br>
+![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase (disabled)<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/v8m0GjG.png) Lonely - display loneliness by doing a certain action <br>
 
