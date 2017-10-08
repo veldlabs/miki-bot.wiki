@@ -7,4 +7,10 @@ Command and Syntax | Description | Usage
 `>setwelcomemessage` | Sets a welcome message for that channel. | `>setwelcomemessage Welcome, -um , to the server!`
 
 
-## Note: `-u` is to display the username of the person who left/join and `-um` is to mention the person who join/left the server.
+## Note: 
+`-u` = username <br>
+`-um` = user mention <br>
+`-o` = guild owner <br>
+`-om` = guild owner mention <br>
+`-g` = guild name <br>
+`-c` = guild count <br>
