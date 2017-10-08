@@ -33,7 +33,7 @@ Commands that involve the use of mekos:<br>
 ## Other Commands
 Commands that aren't in any category but it is in the `Accounts` module:<br>
 
-`>rep <@user>` - Give someone reputation points. You can give 3 reputation points per day, and they reset at 12AM in GMT (UK Time).
+`>rep <@user>` - Give someone reputation points. You can give 3 reputation points per day, and they reset at 12AM in GMT (UK Time). <br>
 `>setrolelevel <level> <role name>` - This means that at a certain level (locally in the server), you will get that role. Only works when Miki has **Manage Roles** permission and you have **Manage Server** permission.
 
 # Events
