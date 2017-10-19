@@ -2,7 +2,7 @@
 These FAQ can be found in the #faq channel of the Miki server.
 
 **Q:** What are mekos?<br>
-**A:** Mekos are a form of currency for miki. You can gain mekos by typing `>daily` and when your guild is beating it's rival you can use `>guildweekly`. Another source of mekos is from people giving them to you by typing `>give <@user> <number>`. You can buy marriageslots with mekos by doing `>buymarriageslot` and saying `yes` to confirm. Also, you can gamble mekos with `>slots`, `>flip` and `>blackjack`.
+**A:** Mekos are a form of currency for Miki. You can gain mekos by typing `>daily` and when your guild is beating it's rival you can use `>guildweekly`. Another source of mekos is from people giving them to you by typing `>give <@user> <number>`. You can buy marriageslots with mekos by doing `>buymarriageslot` and saying `yes` to confirm. Also, you can gamble mekos with `>slots`, `>flip` and `>blackjack`.
 
 **Q:** How do I make Miki mention people in greetings?<br>
 **A:** Typing `-u` will welcome the user to the server or you can use `-um` to also mention the user when they join.
