@@ -1,4 +1,3 @@
-# Fun
 Fun is a module for small, playful commands.
 
 Command and syntax | Description | Usage
