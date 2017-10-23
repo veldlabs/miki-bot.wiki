@@ -10,7 +10,7 @@ Parameters
 [optional] offset (default: 0 , max: N/A) - offset of records
 ```
 
-### /api/1/leaderboards/exp/<id>
+### /api/1/leaderboards/exp/:id
 Get local leaderboards for experience.
 
 Parameters
