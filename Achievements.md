@@ -36,8 +36,6 @@
 
 ### No Longer Obtainable
 ![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before a certain date.<br>
-![](http://i.imgur.com/xXnRMkK.png) Champion- Reach the top of the leaderboards.<br>
-![](http://i.imgur.com/d6BxGY0.png) Glitch - break Miki, and report in Miki server.<br>
 ![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards.<br>
 ![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times.<br>
 ![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
