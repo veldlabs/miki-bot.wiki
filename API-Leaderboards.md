@@ -9,3 +9,13 @@ Parameters
 [optional] amount  (default: 25, max: 100) - amount of records to pull in one time.
 [optional] offset (default: 0 , max: N/A) - offset of records
 ```
+
+### /api/1/leaderboards/exp/<id>
+Get local leaderboards for experience.
+
+Parameters
+```
+<required> key - api key
+[optional] amount  (default: 25, max: 100) - amount of records to pull in one time.
+[optional] offset (default: 0 , max: N/A) - offset of records
+```
