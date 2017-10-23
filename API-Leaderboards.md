@@ -3,9 +3,9 @@ Gets json data for miki leaderboards
 ### /api/1/leaderboards/exp
 Get global leaderboards for experience.
 
-Required query tags
+Parameters
 ```
-[required] key - api key
+<required> key - api key
 [optional] amount  (default: 25, max: 100) - amount of records to pull in one time.
 [optional] offset (default: 0 , max: N/A) - offset of records
 ```
