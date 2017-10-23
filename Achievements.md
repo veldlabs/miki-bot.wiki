@@ -35,7 +35,6 @@
 ![](http://i.imgur.com/4a6C5Kw.png) Overachiever - 12 achievements unlocked
 
 ### No Longer Obtainable
-![](http://i.imgur.com/DqVbfVC.png) Survivor - Special achievement that is obtainable by talking before a certain date.<br>
 ![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards.<br>
 ![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times.<br>
 ![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
