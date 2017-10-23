@@ -1,4 +1,14 @@
 Gets json data for miki leaderboards
+
+## Types
+Leaderboards User
+```
+id     : long
+name   : string
+avatar : string
+score  : int
+```
+
 ## Routes
 ### /api/1/leaderboards/exp
 Get global leaderboards for experience.
