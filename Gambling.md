@@ -19,6 +19,8 @@ Gambling your mekos away.
 3 stars = 1,200% won <br>
 Anything else: 0% won. You're just that bad.
 
-`>blackjack <amount>` - Bet <amount> in a game of blackjack. Note: ties favour Miki.<br>
+`>blackjack <amount>` - Bet <amount> in a game of blackjack. <br>
 
-`>flip <amount> <heads:tails> [-bonus]` - Bet <amount> in a brutal coin toss. `-bonus` is a "bonus" parameter. 
+`>flip <amount> <heads:tails> [-bonus]` - Bet <amount> in a brutal coin toss. `-bonus` is a "bonus" parameter. <br>
+
+`>rps <amount> <rock:paper:scissors>` - Bet <amount> in a game of rock-paper-scissors. <br>
