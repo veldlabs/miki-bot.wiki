@@ -18,6 +18,7 @@
 * [Event Messages](https://github.com/mikibot/miki/wiki/EventMessages)
 * [Fun](https://github.com/mikibot/miki/wiki/Fun)
 * [Gambling](https://github.com/mikibot/miki/wiki/Gambling)
+* [Gaming](https://github.com/mikibot/miki/wiki/Gaming)
 * [General](https://github.com/mikibot/miki/wiki/General)
 * [Guild Accounts](https://github.com/mikibot/miki/wiki/GuildAccounts)
 * [Marriage](https://github.com/mikibot/miki/wiki/Marriage)
