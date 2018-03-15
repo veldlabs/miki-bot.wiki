@@ -1,6 +1,6 @@
 ## NSFW
 
- **These commands only work on channels marked as nsfw!!**
+ **These commands work if the channel's name starts `nsfw-` (Ex. `nsfw-pics`) and if the channel is marked as NSFW!!**
 
 Command and syntax | Description | Usage
 ----------------|--------------|-------
