@@ -13,6 +13,7 @@
 * [Achievements](https://github.com/mikibot/miki/wiki/Achievements)
 * [Actions](https://github.com/mikibot/miki/wiki/Actions)
 * [Admin](https://github.com/mikibot/miki/wiki/Admin)
+* [Anime](https://github.com/mikibot/miki/wiki/Anime)
 * [Donator](https://github.com/mikibot/miki/wiki/Donator)
 * [Event Messages](https://github.com/mikibot/miki/wiki/EventMessages)
 * [Fun](https://github.com/mikibot/miki/wiki/Fun)
