@@ -25,5 +25,6 @@
 * [NSFW](https://github.com/mikibot/miki/wiki/NSFW)
 * [Pasta](https://github.com/mikibot/miki/wiki/Pasta)
 * [Reactions](https://github.com/mikibot/miki/wiki/Reactions)
+* [Role Management](https://github.com/mikibot/miki/wiki/RoleManagement)
 * [Settings](https://github.com/mikibot/miki/wiki/Settings)
 
