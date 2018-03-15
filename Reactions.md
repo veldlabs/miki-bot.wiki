@@ -8,3 +8,4 @@ Command and syntax | Description | Usage
 `>lewd` | Shows a picture of anime girl seeing some lewd stuff.         | `>lewd`
 `>pout`  | Shows a picture of anime girl pouting because she is upset. | `>pout`
 `>smug`  | Shows a picture of anime girl being smug because she thinks she is too good. | `>smug`
+`>stare` | Jiiiiiii...  | `>stare`
