@@ -13,4 +13,4 @@ Command and Syntax | Description | Usage
 `-o` = guild owner <br>
 `-om` = guild owner mention <br>
 `-s` = guild name <br>
-`-s` = guild count <br>
+`-sc` = guild count <br>
