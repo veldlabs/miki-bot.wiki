@@ -23,8 +23,6 @@
 * [Guild Accounts](https://github.com/mikibot/miki/wiki/GuildAccounts)
 * [Marriage](https://github.com/mikibot/miki/wiki/Marriage)
 * [NSFW](https://github.com/mikibot/miki/wiki/NSFW)
-* [OSU!](https://github.com/mikibot/miki/wiki/osu)
-* [Overwatch](https://github.com/mikibot/miki/wiki/overwatch)
 * [Pasta](https://github.com/mikibot/miki/wiki/Pasta)
 * [Reactions](https://github.com/mikibot/miki/wiki/Reactions)
 * [Settings](https://github.com/mikibot/miki/wiki/Settings)
