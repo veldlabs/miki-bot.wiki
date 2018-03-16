@@ -16,7 +16,7 @@ Command and syntax | Description | Usage
 `>pun` | Gives a random pun | `>pun`
 `>reminder <action> in <time>` | Reminds you to do something in a certain amount of time. | `>reminder Do homework in 2 hours and 30 seconds`
 `>reminder -list` | Displays all your reminders and their codes | `>reminder -list`
-`>reminder -clear [reminder code]` | Removes a reminder based on code. | `>reminder -clear 993`
+`>reminder -clear <reminder code>` | Removes a reminder based on code. | `>reminder -clear 993`
 `>roll` | Returns a random number between 1 and 100)| `>roll`
 `>roll [number]` | Returns a random number between 1 and that number | `>roll 60`
 `>roll r[number]d[sides]` | Rolls number of dice of x number of sides | `>roll r2d3`
