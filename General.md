@@ -7,7 +7,7 @@ Command and Syntax | Description | Usage
 `>calc <expression>`  | Calc command helps you calculate a certain mathematical expression | `>calc (6+2)*3`
 `>donate` | Donate command will link you to the Patreon link (https://www.patreon.com/mikibot) | `>donate`
 `>guildinfo` | Displays guild info. | `>guildinfo`
-`>giveaway <name of item> [arguments]` | Host a giveaway using the following arguments: <br> amount(1–…): the amount of winners will be gotten.<br>unique(true/false): whether the winners can not be the same. <br> time(1h23m): the time it will take until the giveaway expires. | `>giveaway a honda civic -amount:10 -unique:true`
+`>giveaway <name of item> [arguments]` | Host a giveaway using the following arguments: <br> `-amount:(Integer>0):` the amount of winners will be gotten.<br>`-unique:(True/False)`: whether the winners can not be the same. <br> `-time:(Time)`: the time it will take until the giveaway expires. | `>giveaway a honda civic -amount:10 -unique:true -time:4h24m`
 `>help`  | Help command gives you list of modules along with its respective commands. | `>help`
 `>info`  | Info command shows info about the bot, mainly just the software used and a small credits.| `>info`
 `>invite` | Miki will PM you a bot invitation link. |`>invite`
