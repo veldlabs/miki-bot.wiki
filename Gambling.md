@@ -23,4 +23,6 @@ Anything else: 0% won. You're just that bad.
 
 `>flip <amount> <heads:tails> [-bonus]` - Bet <amount> in a brutal coin toss. `-bonus` is a "bonus" parameter. <br>
 
+`>lottery [amount of tickets to buy]` - Buy tickets and if you're chosen, you will win the jackpot. <br>
+
 `>rps <amount> <rock:paper:scissors>` - Bet <amount> in a game of rock-paper-scissors. <br>
