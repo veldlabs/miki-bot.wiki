@@ -21,7 +21,7 @@
 ![](http://i.imgur.com/4RBNFHw.png) Novice - get level 3<br>
 ![](http://i.imgur.com/NtMcEKl.png) Intermediate - get level 5<br>
 ![](http://i.imgur.com/Uc7C3tH.png) Experienced - get level 10<br>
-![](http://i.imgur.com/wIPYlZ7.png) Expert - get level 20<br>
+![](http://i.imgur.com/wIPYlZ7.png) Expert - get level 20 <br>
 ![](http://i.imgur.com/JV2ipos.png) Sage - get level 30<br>
 ![](http://i.imgur.com/xUriTgr.png) Master - get level 50<br>
 ![](http://i.imgur.com/l8O5aZz.png) Legend - get level 100<br>
