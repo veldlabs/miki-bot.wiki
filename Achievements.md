@@ -1,8 +1,8 @@
 ### Achievement Achievements
 :crayon: Underachiever - 3 achievements unlocked<br>
 :pencil2: Achiever - 5 achievements unlocked<br>
-:pencil: Overachiever - 12 achievements unlocked<br>
-Completionist - 30 achievements unlocked<br>
+![](https://camo.githubusercontent.com/3e6c82568eb4e651bcdc88dafdfb5f801eab8e28/687474703a2f2f692e696d6775722e636f6d2f34613643354b772e706e67) Overachiever - 12 achievements unlocked<br>
+![](https://camo.githubusercontent.com/892be0199e4a19e8619a6182b483e731ec2bb0b2/687474703a2f2f692e696d6775722e636f6d2f4b4172545a6c6a2e706e67) Completionist - 30 achievements unlocked<br>
 
 ### Gambling Achievements
 :beer: Celebrator - 100K Mekos won in a single lottery<br>
