@@ -1,7 +1,8 @@
 ### Achievement Achievements
-![](http://i.imgur.com/98GL1ZI.png) Underachiever - 3 achievements unlocked<br>
-![](http://i.imgur.com/KArTZlj.png) Achiever - 5 achievements unlocked<br>
-![](http://i.imgur.com/4a6C5Kw.png) Overachiever - 12 achievements unlocked
+:crayon: Underachiever - 3 achievements unlocked<br>
+:pencil2: Achiever - 5 achievements unlocked<br>
+:pencil: Overachiever - 12 achievements unlocked<br>
+Completionist - 30 achievements unlocked<br>
 
 ### Gambling Achievements
 :beer: Celebrator - 100K Mekos won in a single lottery<br>
