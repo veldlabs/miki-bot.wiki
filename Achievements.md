@@ -22,6 +22,7 @@
 ![](http://i.imgur.com/5Ml1fj5.png) Rich - 50K+ Mekos<br>
 ![](http://i.imgur.com/HWOmJs0.png) Minted - 125K+ Mekos<br>
 ![](http://i.imgur.com/5yx1bQq.png) Meko Millionaire - 1M+ Mekos<br>
+:bank: Billionaire - 1B+ Mekos<br>
 
 ### Secret Achievements
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase (disabled)<br>
