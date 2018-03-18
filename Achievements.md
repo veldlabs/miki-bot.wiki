@@ -4,9 +4,9 @@
 ![](http://i.imgur.com/4a6C5Kw.png) Overachiever - 12 achievements unlocked
 
 ### Gambling Achievements
-🍺 Celebrator - 100K Mekos won in a single lottery<br>
-🍸 Absolute Madman - 10M Mekos won in a single lottery<br>
-🍾 Pop da champagne - 250M Mekos won in a single lottery<br>
+:beer: Celebrator - 100K Mekos won in a single lottery<br>
+:cocktail: Absolute Madman - 10M Mekos won in a single lottery<br>
+:champagne: Pop da champagne - 250M Mekos won in a single lottery<br>
 
 ### General Achievements
 ![](http://i.imgur.com/akhH3oJ.png) Chef - create a `>pasta`<br>
@@ -30,8 +30,8 @@
 ![](http://i.imgur.com/4pRpWNW.png) Loaded - 10K+ Mekos<br>
 ![](http://i.imgur.com/5Ml1fj5.png) Rich - 50K+ Mekos<br>
 ![](http://i.imgur.com/HWOmJs0.png) Minted - 125K+ Mekos<br>
-🤑 Meko Millionaire - 1M+ Mekos<br>
-🏦 Billionaire - 1B+ Mekos<br>
+:money_mouth_face: Meko Millionaire - 1M+ Mekos<br>
+:bank: Billionaire - 1B+ Mekos<br>
 
 ### Secret Achievements
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase (disabled)<br>
