@@ -34,6 +34,9 @@
 :money_mouth_face: Meko Millionaire - 1M+ Mekos<br>
 :bank: Billionaire - 1B+ Mekos<br>
 
+### Voting Achievements
+
+
 ### Secret Achievements
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase (disabled)<br>
 ![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky (disabled)<br>
