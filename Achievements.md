@@ -35,9 +35,9 @@
 :bank: Billionaire - 1B+ Mekos<br>
 
 ### Voting Achievements
-:email: Helper -  1 vote on [Discord Bots](https://discordbots.org/bot/160105994217586689/vote) <br>
-:ballot_box: Voter - 25 votes on [Discord Bots](https://discordbots.org/bot/160105994217586689/vote) <br>
-:card_file_box: Elector - 200 votes on [Discord Bots](https://discordbots.org/bot/160105994217586689/vote) <br>
+:email: Helper -  1 vote for Miki on [Discord Bots](https://discordbots.org/bot/160105994217586689/vote) <br>
+:ballot_box: Voter - 25 votes for Miki on [Discord Bots](https://discordbots.org/bot/160105994217586689/vote) <br>
+:card_file_box: Elector - 200 votes for Miki on [Discord Bots](https://discordbots.org/bot/160105994217586689/vote) <br>
 
 ### Secret Achievements
 ![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase (disabled)<br>
