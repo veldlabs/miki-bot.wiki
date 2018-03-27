@@ -13,6 +13,4 @@ Command and Syntax | Description | Usage
 `>lovedpasta <name of pasta>` | List of your upvoted pastas. | `>lovedpasta`
 `>mypasta <page>` | Lists the pastas you created. | `>mypasta`
 `>pasta <name>`  | Uses a copypasta. | `>pasta haha`
-`>poppasta` | Shows most used pastas. | `>poppasta`
 `>searchpasta <keyword>`  | Searches a copypasta on pasta database. | `>searchpasta dank_meme`
-`>toppasta` | Shows top rated pastas. | `>toppasta`
