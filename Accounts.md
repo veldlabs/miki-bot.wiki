@@ -43,4 +43,4 @@ Whenever a player messages, Miki grants experience based on a few factors includ
 
 ### Checking for achievements
 If a player messages something that is in relation to an achievement, the bot will grant the player the achievement. For the list of achievements, check them here [achievements](https://github.com/velddev/miki/wiki/Achievements) <br>
-In addition, you can type `>achievements` to see what achievements you have. Furthermore, you can do `>achievements @user` to see other people's achievements.
+In addition, you can type `>achievements` to see what achievements you have. Furthermore, you can do `>achievements @user` or `>achievements [user Id]` to see other people's achievements.
