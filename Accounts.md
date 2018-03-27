@@ -15,6 +15,7 @@ Profile shows all information about your account:<br>
 
 `>profile` - shows your profile<br>
 `>profile <@user>` - shows the mentioned person's profile<br>
+`>profile <user ID>` - shows the profile of the person with that user ID<br>
 
 ## Database Commands
 Database-related command:<br>
