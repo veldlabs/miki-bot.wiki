@@ -4,6 +4,11 @@
 ![](https://camo.githubusercontent.com/3e6c82568eb4e651bcdc88dafdfb5f801eab8e28/687474703a2f2f692e696d6775722e636f6d2f34613643354b772e706e67) Overachiever - 12 achievements unlocked<br>
 ![](https://camo.githubusercontent.com/892be0199e4a19e8619a6182b483e731ec2bb0b2/687474703a2f2f692e696d6775722e636f6d2f4b4172545a6c6a2e706e67) Completionist - 30 achievements unlocked<br>
 
+### Donator Achievements
+![](http://i.imgur.com/PGPZGY0.png) Donator - Use 1 Donator key<br>
+:cupid: Supporter - Use 5 Donator keys<br>
+:heart_decoration: Sponsor - Use 25 Donator keys<br>
+
 ### Gambling Achievements
 :beer: Celebrator - 100K Mekos won in a single lottery<br>
 :cocktail: Absolute Madman - 10M Mekos won in a single lottery<br>
@@ -13,7 +18,6 @@
 ![](http://i.imgur.com/akhH3oJ.png) Chef - create a `>pasta`<br>
 ![](http://i.imgur.com/VfzybGo.png) Contributor - an achievement for the contributors<br> 
 ![](http://i.imgur.com/J0t7Fgd.png) Developer - an achievement for the developer<br>
-![](http://i.imgur.com/PGPZGY0.png) Donator - donate and join the Miki discord server<br>
 ![](http://i.imgur.com/2LE5RuQ.png) Don't Touch That! - use a command you don't have permissions for.<br>
 ![](http://i.imgur.com/aQdYrOx.png) Informed - use the `>info` command<br>
 
@@ -45,8 +49,8 @@
 ![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase (disabled)<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/v8m0GjG.png) Lonely - display loneliness by doing a certain action <br>
+![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
 
 ### No Longer Obtainable
 ![](http://i.imgur.com/vb69EBV.png) Guardian - Reach the leaderboards.<br>
 ![](http://i.imgur.com/I8m5nHh.png) Pervert - Special achievement by doing >nsfw 100+ times.<br>
-![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
