@@ -19,7 +19,7 @@ Arguments: <br>
 `-optable:(true/false)` - Sets whether the role will be displayed in `>iamlist` <br>
 `-level-required:(number)` - Sets level requirement to obtain or assign role in `>iamlist` <br>
 `-role-required:(role name)` - Sets what other role is required to obtain the role <br>
-`-price:(amount)` - Sets amount of mekos needed to buy the role in. (Owner of server gets the mekos) <br>
+`-price:(amount)` - Sets amount of mekos needed to buy the role in. (Nobody gets the mekos) <br>
 **Examples:**<br>
 `>configrole "Nerd" -level-required:5 -automatic:true`<br>
 `>configrole "Rich" -optable:true -price:1000000`
