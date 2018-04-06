@@ -21,7 +21,6 @@ Profile shows all information about your account:<br>
 Database-related command:<br>
 
 `>syncname` - If your username isn't the same as the one in the database, do this. <br>
-`>syncavatar` - If your avatar isn't the same as the one in the database, do this.
 
 ## Money Commands
 Commands that involve the use of mekos:<br>
