@@ -34,14 +34,22 @@ Parameters
 <required> key - api key
 ```
 
-### /api/1/leaderboards/guilds/[:page]
-Get local leaderboards for guild experience.
+
+### /api/1/leaderboards/reputation/[:id]/[:page]
+Get local leaderboards for reputation.
 
 Parameters
 ```
 <required> key - api key
 ```
 
+### /api/1/leaderboards/pastas/[:page]
+Get local leaderboards for pastas loved.
+
+Parameters
+```
+<required> key - api key
+```
 
 ### /api/1/leaderboards/commands/[:id]/[:page]
 Get local leaderboards for command usage.
