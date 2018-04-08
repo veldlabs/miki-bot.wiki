@@ -10,60 +10,43 @@ score  : int
 ```
 
 ## Routes
-### /api/1/leaderboards/exp
-Get global leaderboards for experience.
-
-Parameters
-```
-<required> key - api key
-[optional] amount (default: 25, max: 100) - amount of records to pull in one time.
-[optional] offset (default: 0 , max: N/A) - offset of records
-```
-
-### /api/1/leaderboards/exp/:id
+### /api/1/leaderboards/experience/[:id]/[:page]
 Get local leaderboards for experience.
 
 Parameters
 ```
 <required> key - api key
-[optional] amount (default: 25, max: 100) - amount of records to pull in one time.
-[optional] offset (default: 0 , max: N/A) - offset of records
-```
-### /api/1/leaderboards/mekos
-Get global leaderboards for mekos.
-
-Parameters
-```
-<required> key - api key
-[optional] amount (default: 25, max: 100) - amount of records to pull in one time.
-[optional] offset (default: 0 , max: N/A) - offset of records
 ```
 
-### /api/1/leaderboards/mekos/:id
+### /api/1/leaderboards/currency/[:id]/[:page]
 Get local leaderboards for mekos.
 
 Parameters
 ```
 <required> key - api key
-[optional] amount (default: 25, max: 100) - amount of records to pull in one time.
-[optional] offset (default: 0 , max: N/A) - offset of records
 ```
-### /api/1/leaderboards/commands
-Get global leaderboards for command usage.
+
+### /api/1/leaderboards/reputation/[:id]/[:page]
+Get local leaderboards for reputation.
 
 Parameters
 ```
 <required> key - api key
-[optional] amount (default: 25, max: 100) - amount of records to pull in one time.
-[optional] offset (default: 0 , max: N/A) - offset of records
 ```
 
-### /api/1/leaderboards/commands/:id
+### /api/1/leaderboards/guilds/[:page]
+Get local leaderboards for guild experience.
+
+Parameters
+```
+<required> key - api key
+```
+
+
+### /api/1/leaderboards/commands/[:id]/[:page]
 Get local leaderboards for command usage.
 
 Parameters
 ```
 <required> key - api key
-[optional] amount (default: 25, max: 100) - amount of records to pull in one time.
-[optional] offset (default: 0 , max: N/A) - offset of records
 ```
