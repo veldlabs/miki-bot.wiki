@@ -23,4 +23,4 @@ Command and syntax | Description | Usage
 `>roll [spicy stuff]` | Do math | `roll r2d3+2` (returns 2 3-sided dice + 2 added to the final sum)
 `>roulette` | Picks a random user from member list | `>roulette`
 `>safe <tags>` | Returns a 'safe for work' image based on your tags. To exclude some tags, write `-<tag>` | `>safe kancolle` or `>safe -loli`
-`>ship [@user]`, `>ship [user ID]` |Ship yourself and show your compatibility rate with another user. If you don't put any arguments, it ships you with a random user in your server. | `>ship`, `>ship @Veld`, `>ship 102405515060994048`
+`>ship <user/mention>` |Ship yourself and show your compatibility rate with another user. | `>ship`, `>ship @Veld`, `>ship 102405515060994048`
