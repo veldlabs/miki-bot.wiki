@@ -20,7 +20,7 @@ Whenever a player messages, Miki grants experience based on a few factors.  If t
 To disable a command, type `>setcommand <command> 0`. Please note that this is on a per-channel basis.
 
 ### Miki isn't responding, what can I do?<br>
-Try typing `miki.prefix >` on your server.
+Try typing `miki.prefix` to check whether the prefix has been changed.
 
 ### The Direct Messages are annoying! What do I do?<br>
 You can stop from Miki Directly Messaging you personally by typing `>togglepm`.
@@ -30,9 +30,6 @@ Simply type `>toggleguildnotifications`
 
 ### How do I divorce someone when they're not in my server anymore?
 You do `>divorce <Name as shown in your profile>`.
-
-### `>toggleerrors` won't give me any error notifications and how do I fix this?<br>
-Either you didn't toggle Direct Messages by doing `>togglepm` or Miki is being rate limited.
 
 ### The name/avatar on my profile isn't the same as my username/avatar, what do I do?<br>
 You just do `>syncname` to update your username to the database. Same with `>syncavatar` to sync your avatar into database.
