@@ -12,6 +12,8 @@ Command and Syntax | Description | Usage
 # Command/Module Management
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
-`>setevent <event> 1 or 0`  | Sets the state of an event for the **channel**. | `>setevent achievements 0`
+`>setevent <event> 1 or 0`  | Sets the state of an event for the **channel**. Can also be used to set the state of a command for the **channel** | `>setevent achievements 0` `>setevent ping 0`
+`>setcommand <command> 1 or 0` | An alias of `>setevent`. | `>setcommand achievements 0` `>setcommand ping 0`
 `>setmodule <module> 1 or 0`  | Sets the state of a module for the **channel**. | `>setmodule accounts 0`
-`>setcommand <command> 1 or 0` | Sets the state of a command for the **channel**. | `>setcommand ping 0`
+You can add `-g` at the end of the command to apply the state of an event/command/module for the entire server <br>
+For example, type `>setevent ping 0 -g` to disable `>ping` for the entire server.
