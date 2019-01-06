@@ -1,8 +1,6 @@
 # Miki
 ### Information
 * [Home](https://github.com/velddev/miki/wiki)
-* [About](https://github.com/velddev/miki/wiki/About)
-* [Credits](https://github.com/velddev/miki/wiki/Credits)
 * [FAQ](https://github.com/velddev/miki/wiki/FAQ)
 
 ### API (unreleased)
