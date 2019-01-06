@@ -3,9 +3,6 @@
 * [Home](https://github.com/velddev/miki/wiki)
 * [FAQ](https://github.com/velddev/miki/wiki/FAQ)
 
-### API (unreleased)
-* [Leaderboards](https://github.com/mikibot/miki/wiki/API-Leaderboards)
-
 ### Modules
 * [Accounts](https://github.com/mikibot/miki/wiki/Accounts)
 * [Achievements](https://github.com/mikibot/miki/wiki/Achievements)
