@@ -1,6 +1,7 @@
 # Miki
 ### Information
 * [Home](https://github.com/velddev/miki/wiki)
+* [Custom Commands](https://github.com/mikibot/miki.bot/miscript)
 * [FAQ](https://github.com/velddev/miki/wiki/FAQ)
 
 ### Modules
