@@ -15,3 +15,20 @@ say "Hello $[author]"
 ```
 This would for example return
 > Hello Veld
+
+## Conditionals
+Different responses are also allowed. You can for example add conditional branches. This is shown below.
+```lua
+if $author = "Veld" then
+    say "Hello Veld!"
+else
+    say "Wait, you're not Veld!"
+```
+
+## Stop sequences
+Since there is a message limit on Discord, I figured that using `if` and `else` over and over again is not a good idea for bigger commands. so I've added `stop` that will stop the script and return the current output.
+```lua
+say "This message will be shown!"
+stop
+say "However, this message will be ignored!"
+```
