@@ -23,6 +23,7 @@ if $author = "Veld" then
     say "Hello Veld!"
 else
     say "Wait, you're not Veld!"
+end
 ```
 
 ## Stop sequences
