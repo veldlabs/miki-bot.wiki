@@ -44,10 +44,10 @@
 :card_file_box: Elector - 200 votes for Miki on [Discord Bots](https://discordbots.org/bot/160105994217586689/vote) <br>
 
 ### Secret Achievements
-![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase (disabled)<br>
-![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky (disabled)<br>
-![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase (disabled)<br>
-![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase(disabled)<br>
+![](http://i.imgur.com/cCWImPY.png) Lenny  - say a secret phrase<br>
+![](http://i.imgur.com/dhpxWlD.png) Lucky - very lucky<br>
+![](http://i.imgur.com/5cGT9Z8.png) o shit waddup! - say a secret phrase<br>
+![](http://i.imgur.com/0ZBEqOh.png) Shipgirl - say a secret phrase<br>
 ![](http://i.imgur.com/Qm7R2Tv.png) Unlucky - never lucky...<br>
 ![](http://i.imgur.com/v8m0GjG.png) Lonely - display loneliness by doing a certain action <br>
 
