@@ -33,3 +33,12 @@ say "This message will be shown!"
 stop
 say "However, this message will be ignored!"
 ```
+
+# Adding your commands to miki.
+So now that you have a script going for yourself. Lets check how to add it in your server!
+> WARNING: this only works if you have the `MANAGE ROLES` permissions on a Discord server.
+```
+>createcommand "testcommand" say "$[author]! Long time no see!"
+```
+And if everything goes well, you will see this:<br><br>
+![image](https://i.imgur.com/CBVClgq.png)
