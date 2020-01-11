@@ -2,7 +2,7 @@
 ### Information
 * [Home](https://github.com/velddev/miki/wiki)
 * [Custom Commands](https://github.com/Mikibot/Miki.Bot/wiki/MiScript)
-* [Guide To Mekos] (https://github.com/Mikibot/bot/wiki/Mekos)
+* [Guide To Mekos](https://github.com/Mikibot/bot/wiki/Mekos)
 * [FAQ](https://github.com/velddev/miki/wiki/FAQ)
 
 ### Modules
