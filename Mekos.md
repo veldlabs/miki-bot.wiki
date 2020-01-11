@@ -1,10 +1,12 @@
 # __**Mekos Guide**__
 
 
-**What Are Mekos And How Are They Gained?**
+## **What Are Mekos And How Are They Gained?**
 Mekos are the currency of Miki bot, They can be gained through use of the commands `>daily` and `>weekly`, Mekos are also gained when voting for the bot on Top.gg.
 
-**How Can I Gamble With my Mekos?**
+***
+
+## **How Can I Gamble With my Mekos?**
 There are a variety of different commands you can use to gamble with your mekos:
 
 __**BlackJack**__`>bj new <bet> ok`
@@ -19,14 +21,15 @@ Flip a coin, Guess the correct side to win.     **Max Bet:** 10,000             
 __**Rock, Paper, Scissors**__`>rps <bet> <r, p or s>`
 Play a game of Rock Paper Scissors.               **Max Bet:** 10,000             **Payout:** Double Your Bet
 
+***
 
-__**What Else Can I Do With My Mekos?**__
+## __**What Else Can I Do With My Mekos?**__
 - Buying backgrounds for your `>exp` card (Using `>buybackground <number>` ( 0 to 38)
 
 - Changing the Front and back Colors of your `>exp` card using `>setfrontcolor <color Hex>` and `>setbackcolor <color Hex>`
 
 - Buy roles, Available roles will be displayed on `>iamlist` and can be acquired using `>iam <Role Name>`
 
-- Buying marriage slots using `>buymarriageslot`, you begin with 5 and can buy up to 10, or 15 if you're a donator
+- Buying marriage slots using `>buymarriageslot`, you begin with 5 and can buy up to 10, the maximum is increased to 15 slots for donators.
 
 - Give them to other people using `>give @user <Amount>` 
