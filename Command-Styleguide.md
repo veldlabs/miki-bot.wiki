@@ -11,7 +11,7 @@
 - Be sure to always have a default implementation that at least indexes the command.
 e.x.
 ```v
-[Command("blackjack")]
+[Command(blackjack)]
 	-> [Command()]: shows information about the command and usage of subcommands
 	-> [Command(new)]: starts a new session
 	-> [Command(...)]: interacts on an existing session
