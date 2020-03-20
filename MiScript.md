@@ -1,1 +1,1 @@
-> ℹ️ This page has been moved to https://miki.ai/guides/using-miscript-to-create-custom-commands/
+> ⚠️ This page has been moved to https://miki.ai/guides/using-miscript-to-create-custom-commands/
