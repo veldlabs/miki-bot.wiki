@@ -16,3 +16,7 @@ e.x.
 	-> [Command(new)]: starts a new session
 	-> [Command(...)]: interacts on an existing session
 ```
+
+# Embeds
+
+![Embed style guide](https://imgur.com/1SjJVjE.png)
