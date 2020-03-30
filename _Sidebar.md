@@ -25,3 +25,5 @@
 * [Role Management](https://github.com/mikibot/miki/wiki/RoleManagement)
 * [Settings](https://github.com/mikibot/miki/wiki/Settings)
 
+### Contributing
+* [Embed styleguide](https://github.com/Mikibot/bot/wiki/Command-Styleguide)
