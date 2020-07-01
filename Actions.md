@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/actions for more up to date information!
+
 # Actions
 Actions are basic functions to communicate with other players.
 
