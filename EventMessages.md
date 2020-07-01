@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/event-messages for more up to date information!
+
 # Event Messages
 This module contains commands regarding welcome or leave messages for your server.
 
