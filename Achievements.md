@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/achievements for more up to date information!
+
 ### Achievement Achievements
 :crayon: Underachiever - 3 achievements unlocked<br>
 :pencil2: Achiever - 5 achievements unlocked<br>
