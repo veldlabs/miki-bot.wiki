@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/admin for more up to date information!
+
 # Admin Commands
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
