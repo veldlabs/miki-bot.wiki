@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/fun for more up to date information!
+
 Fun is a module for small, playful commands.
 
 Command and syntax | Description | Usage
