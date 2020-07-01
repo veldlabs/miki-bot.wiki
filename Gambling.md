@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/gambling for more up to date information!
+
 ## Gambling
 Gambling your mekos away.
 
