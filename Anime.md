@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/anime for more up to date information!
+
 # Anime Commands
 Command and Syntax | Description | Usage
 ----------------|--------------|-------
