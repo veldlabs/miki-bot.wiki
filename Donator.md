@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/donator for more up to date information!
+
 # Donator Commands
 Donator-only commands
 
