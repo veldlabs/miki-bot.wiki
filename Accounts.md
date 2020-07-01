@@ -1,3 +1,5 @@
+> This guide is out of date, move to https://miki.ai/guides/accounts for more up to date information!
+
 # Profiles
 Profiles is one big module that keeps track of anything related to your account.
 
