@@ -1,4 +1,4 @@
-> This guide is out of date, move to https://miki.ai/guides/achievements for more up to date information!
+> This guide is out of date, move to https://miki.bot/guides/achievements for more up to date information!
 
 ### Achievement Achievements
 :crayon: Underachiever - 3 achievements unlocked<br>
